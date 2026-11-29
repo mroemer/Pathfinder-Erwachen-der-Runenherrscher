@@ -1,3 +1,151 @@
+# Sitzung vom 25. November 2026: Myrianas Bitte und die Lichtbringer
+
+## Hilferufe im Nebel
+
+Cal hört am Tümpel erneut ein Brüllen und einen Hilferuf, die sonst niemand
+wahrnimmt. Kyras versucht, ihn mit dem Seil zu sichern, doch Cal hält ihn
+davon ab: Er hat nicht vor, einfach vom Pfad zu laufen. Yap warnt, dass der
+Sumpf die Gefährten vom Weg locken will und dass er niemanden wiedergesehen
+hat, der ihn verlassen hat. Cal nimmt überall nekromantische Magie wahr,
+kann aber in der Richtung der Rufe nichts ausmachen. Auf Kyras' Nachfrage
+erklärt Yap, dass der Sumpf erst in den letzten Wochen nach und nach
+verfallen ist. Als die Rufe verstummen, fürchtet Cal, jemanden im Stich
+gelassen zu haben. Tobin erinnert die Gruppe daran, dass sie zu Myriana
+wollte. Die Gefährten bleiben auf dem Pfad und folgen Yap weiter.
+
+## Myriana am Weidenweiß
+
+Auf einer Lichtung zeigt Yap den Gefährten Myrianas Körper an einem kahlen
+Baum. Dahinter liegt Weidenweiß, der Teich, an dem die Nymphe ihr Reich
+hatte. Cal verbirgt die Gruppe mit einem Zauber vor Untoten, bevor Tobin den
+Leichnam untersucht. Myrianas Gliedmaßen wurden abgerissen. Neben dem Baum
+findet die Gruppe eine Vertiefung mit Schleifspuren. Tobin vermutet, dass
+dort ein Oger gelegen haben könnte; sicher bestimmen lässt sich die Spur
+nicht.
+
+Am Baum hören mehrere Gefährten ein Flüstern: "Sie hätte sich nicht
+verliebt. Ihr Herz hat uns das angetan. Warum lässt sie uns nicht frei?"
+Fox spürt trotz ihrer Ohrenstöpsel, wie die Stimme ihr Hoffnung macht.
+Die Gefährten nehmen ein Band zwischen dem Leichnam und dem Teich wahr.
+Es ist Myrianas Stimme, doch wen sie mit "uns" meint, bleibt offen.
+
+Die Gefährten treten ans Wasser. Myrianas Geist erhebt sich aus einem
+Wirbel und blendet mehrere von ihnen, darunter Fox, Jakardros und Thal.
+Brocc behält dank Tobins Trommeln sein Augenlicht. Myriana erkennt an Thal
+Lamatars Geruch und wirft den Angesprochenen vor, sie hätten Lamatar in den
+Tod laufen lassen, statt die Unholde aufzuhalten. Auf Fox' Frage erzählt
+sie, dass ihr Geliebter Lamatar Bayden ihr bei einem ihrer Treffen genommen
+wurde. Sie hörte die Angreifer vom Großen Haken sprechen, bevor sie starb.
+Dort soll ein mächtiger Nekromant sein. Myriana hat versucht, Lamatar
+wiederzuerwecken, doch etwas hat sie daran gehindert.
+
+Myriana verschwindet kurz im Teich und tritt Kyras aus dem Nebel entgegen.
+Auch er erblindet, widersteht aber dem Versuch des Geistes, ihm die
+Lebenswärme zu entziehen. Als Fox einwendet, dass sie Myriana sehend besser
+helfen könnten, erklärt die Nymphe, sie wolle nicht so gesehen werden. Sie
+glaubt, dass Lamatar etwas Schlimmeres als der Tod widerfahren ist. Die
+Gefährten sollen am Großen Haken herausfinden, was ihm angetan wurde, ihn
+von seinem Schicksal befreien und ihr etwas von seinem Körper bringen.
+Eine Haarlocke oder ein Fingernagel genüge, damit sie ihn wiedererwecken
+könne. Wo Myriana starb und was genau aus Lamatar wurde, bleibt ungeklärt.
+
+Als Kyras um Hilfe für die Geblendeten bittet, bietet Myriana den Gefährten
+für ihre Zusage einen direkten Rückweg zu den Fähren an. Beim Verlassen
+des Sumpfes würden sie wieder sehen können. Sollten sie sie hintergehen,
+werde sie ihre Träume heimsuchen. Sie zieht sich ins Wasser zurück. Brocc
+führt die Gruppe auf dem Rückweg im Gänsemarsch. Als sich der Nebel
+lichtet, kann Kyras die Fähren wieder sehen.
+
+## Zurück in Schildkrötenfähre
+
+Die Rückfahrt über den Lehmgrundsee verläuft ohne Zwischenfall. Die
+Gefährten kommen am Abend in Schildkrötenfähre an und beschließen, erst
+am nächsten Morgen aufzubrechen. Gina will wegen der Fragen, die Kyras
+über die Ranickfeste gestellt wurden, nach der Feste sehen. Fox will auf
+dem Weg zum Großen Haken keine Zeit mit einer gründlichen Suche verlieren.
+Die Gruppe übernimmt Myrianas Auftrag und einigt sich darauf, auf dem
+Hinweg nur kurz nach dem Rechten zu sehen. Für die Reise besorgt sie
+warme Kleidung und Proviant.
+
+Cal, Tobin und Kyras suchen den alten Nick am Kai auf. Kyras zeigt ihm
+einen Zahn des Knochenhechts als Beweis, dass das Ungeheuer tot ist. Nick
+will die Fischer zusammentrommeln und lädt die Gefährten ins
+Wohlbekommens ein. Auf dem Rückweg gibt Tobin Kyras die Vorlage für die
+Standarte und macht ihm Mut. Kyras sagt zu, ihm beim Banner zu helfen.
+
+Vor dem Auftritt zeigt Cal Gina seinen Schwertgriff. Gina erkennt darin
+Technik aus Numeria und findet ein leeres Fach für eine Batterie. Sie
+kennt ein passendes Exemplar aus einem Museum in Korvosa, doch dieses
+ist entladen. Was der Griff mit einer geladenen Batterie tut, wissen sie
+nicht. Cal erzählt Gina, dass sein Meister kurz auf dem Fest aufgetaucht
+sei und ihm den Griff geschenkt habe. Der Meister habe gemeint, Gina
+könne etwas darüber wissen. Das überrascht beide, denn Gina kennt ihn
+nicht.
+
+## Ein Auftritt und ein Name
+
+Im vollen Wohlbekommens erzählt Tobin den Kampf gegen den Knochenhecht
+als Heldenepos. Fox spielt die Szenen mit Gesten und Mimik mit, Cal
+lässt Papierfiguren über Tobin schweben, Kyras zeigt den großen Zahn
+und Gina stellt den Fisch mit jeder Geste noch etwas größer dar. Nick
+beginnt zu klatschen, das Publikum stimmt ein und wirft Münzen auf die
+Bühne. Tobin kann sich einen Seitenhieb auf Dr. Dranzel nicht verkneifen.
+Kyras fragt unter den Gästen erneut nach Irena und Leandell. Jemand hat
+die beiden gesehen, kennt sie aber nicht; Kyras erhält keine neue Spur.
+
+Fox und Gina sprechen über Myrianas Schmerz und die Frage, ob sie Lamatar
+wirklich ins Leben zurückholen kann. Welche Rolle Barl Bruchbein dabei
+spielt, bleibt offen. Beide möchten Myriana helfen. Als sie
+Brocc und Shalelu eng beieinandersitzen sehen, nehmen sie sich vor, ein
+Auge auf die beiden zu haben.
+
+Kyras hat nach Tobins Vorlage einen ersten Entwurf der Standarte genäht.
+Fox greift die Namensfrage wieder auf: Sie möchte die Erinnerung an Fafnir
+bewahren, während Kyras sein Name vor allem traurig macht. Die Gefährten
+einigen sich auf **Lichtbringer** und einen leuchtenden Schild als Zeichen.
+Tobin stickt Sarenraes Ankh verkehrt herum auf das Banner, sodass es wie
+ein Stinkefinger aussieht. Auch Erastils Bogen gerät ihm eher zur Trommel.
+Kyras zieht den Faden des Bogens heraus und stickt ihn so neu, dass Bogen
+und Pfeil zu erkennen sind. Danach lassen die Gefährten den Abend ausklingen
+und gehen schlafen.
+
+## Die Wölfe am Weg
+
+Am nächsten Morgen brechen die Lichtbringer auf und folgen dem Schädelfluss.
+Unterwegs bittet Gina Cal, Kyras' Rune erneut zu bannen. Diesmal löst Cal
+das Zeichen von Kyras' Schulter; es zerstiebt in schwarze Punkte und
+verschwindet. Kyras umarmt ihn vor Erleichterung.
+
+An der Stelle, an der Shalelu entführt wurde, finden die Gefährten einen
+toten Oger und die toten Wölfe Schwinge, Feder und Rute. Shalelu erzählt,
+dass die Wölfe sie gegen die Oger verteidigt hatten, bis sie das Bewusstsein
+verlor. Tobin prüft bei jedem Wolf, ob er noch lebt, und verstummt. Cal
+versucht, Jakardros zu trösten, der sich Vorwürfe macht. Die Gefährten
+begraben die Wölfe mit Broccs Hilfe. Zum Abschied lässt Tobin das traurige
+Heulen eines Rudels erklingen, bevor sie weiterziehen.
+
+## Die verwüstete Ranickfeste
+
+Am späten Nachmittag erreicht die Gruppe die Ranickfeste. Brocc hilft
+bei der Erkundung mit Unsichtbarkeit, und Tobin hält per "Botschaft"
+Kontakt zu Fox und Cal. Die beiden finden im Innenhof weitere tote Oger,
+aber keine Anzeichen dafür, dass sich jemand in der Feste eingenistet
+hat. Die hölzernen Stockwerke des Bergfrieds sind in den Keller gestürzt,
+und stellenweise glimmt es noch. Fox und Cal kehren ohne gründliche
+Suche zurück. Tobin setzt das verbliebene Tor mit einem Zauber wieder in
+die Scharniere.
+
+Jakardros und Thal sehen sich den Schaden selbst an. Shalelu verspricht
+Jakardros, beim Wiederaufbau zu helfen, und sagt, dass sie sich den
+Schwarzpfeilen anschließen würde, wenn sie sie aufnehmen wollen. Brocc
+schlägt vor, dass sie stattdessen mit den Lichtbringern weiterzieht.
+Die beiden vertagen das Gespräch. Auch Fox soll sich einen Beitritt
+überlegen, entscheidet sich aber noch nicht.
+
+Hier endet die Sitzung: Die Lichtbringer schlagen in der Ranickfeste ihr
+Nachtlager auf, stellen Wachen und legen sich schlafen. Ihr nächstes Ziel ist
+der Große Haken.
+
 # Sitzung vom 18. November 2026: Der Knochenhecht und der Schimmersumpf
 
 ## Yaps Bitte und Kyras' Suche

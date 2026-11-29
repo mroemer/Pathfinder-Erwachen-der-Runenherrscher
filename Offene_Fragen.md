@@ -1,23 +1,37 @@
 
 # Offene Fragen
 
+* Wen meint Myrianas Stimme mit "uns" in dem Flüstern beim Weidenweiß? Die Gefährten nahmen dort ein Band zwischen ihrem Leichnam und dem Teich wahr. - 261125
 * Wer oder was ruft hinter dem giftgrünen Teich im Schimmersumpf um Hilfe? Cal hört die Rufe aus dem Nebel, Kyras hört nichts. Die Gruppe hat die Quelle noch nicht untersucht. - 261118
+
+  261125: Cal hörte die Rufe erneut. Yap warnte, dass der Sumpf die Gruppe vom Pfad zu locken versuche. Cal nahm überall nekromantische Magie wahr, konnte aber keine Quelle der Rufe ausmachen. Die Gefährten blieben auf dem Pfad.
+
 * Was löste Ginas Vision auf dem Ziegenpfad aus? Gina sah in Fox ihre frühere Gefährtin Maren und glaubte, ein Monster greife sie an. Fox sah kein Monster; Brocc entdeckte keine magische Aura. - 261118
 * Was ist Myriana zugestoßen, und hängt es mit dem Verfall des Schimmersumpfs zusammen? Laut Yap lag ihr Körper nach dem letzten bekannten Treffen mit Lamatar reglos an einem Baum, während sie weiterhin geisterhaft in ihrem Teich erschien. Yap hat nicht gesehen, was geschah. Die Gruppe hat Myriana noch nicht erreicht. - 261118
+
+  261125: Die Gruppe fand Myrianas Leichnam mit abgerissenen Gliedmaßen und sprach am Weidenweiß mit ihrem Geist. Laut Yap verfiel der Sumpf danach über mehrere Wochen. Myriana erwartet, dass der Sumpf sich erholt, wenn sie Lamatar wiedererwecken kann. Wer Myriana tötete, wo sie starb und wie der Verfall mit den Ereignissen zusammenhängt, ist nicht geklärt.
+
 * Was bewirkt der schwarze siebenzackige Stern auf Kyras' Oberarm, und wie lässt sich die Magie entfernen? Brocc und Cal erkennen eine schwache, abklingende Aura der Verwandlung; etwas an Kyras wurde verändert, die genaue Wirkung bleibt unbekannt. Cal spürt beim Bannversuch einen widerständigen magischen Kern, kann ihn aber nicht auflösen. Das Zeichen bleibt. - 261111
+
+  261125: Cal entfernte das Zeichen mit "Magie bannen". Was die Markierung bewirkte, bleibt unbekannt.
+
 * Wer sind Irena und Leandell tatsächlich, wohin sind sie verschwunden, und wo ist Kyras' Adamantschwert? Nach dem ungewöhnlich wirkenden Schnaps führten die beiden ihn ins Gasthaus. In traumartigen Erinnerungsfetzen beantwortete er einer Frauenstimme Fragen zur unbewachten Ranickfeste und den Fähigkeiten seiner Gefährten. Am Morgen fehlt sein Schwert; der Wirt hat den Aufbruch der Frauen nicht bemerkt, und die Durchsuchung ihres Zimmers liefert keine weiterführenden Spuren. Ihre genaue Beteiligung an Befragung, Markierung und dem Verschwinden des Schwerts ist ungeklärt. - 261111
 
   261118: Herrmann verwies Kyras und Tobin an eine andere Halbelfin namens Irena. Sie war nicht beim Fest und konnte ihnen keinen Hinweis auf die beiden Gesuchten geben.
 
+  261125: Kyras fragte im Wohlbekommens erneut nach den beiden. Ein Gast hatte sie gesehen, kannte sie aber nicht. Es ergab sich keine neue Spur.
+
 * Warum trägt ungefähr die Hälfte der Festgäste in Schildkrötenfähre Sihedron-Tätowierungen? Gina erkannte die Zeichen im offenbar einheimischen Publikum; eine nähere Untersuchung steht aus. - 261104
 * Wer ist die Cal vertraute magische Erscheinung an der Bar, und was bewirkt ihr Geschenk aus Numeria? Der Mann übergab ihm einen Schwertgriff ohne Klinge und Handschutz, aber mit einem Knopf. Seine Identität und die Funktion des Gegenstands wurden nicht ausdrücklich geklärt. - 261104
+
+  261125: Cal sagte Gina, dass sein Meister ihm den Griff beim Fest geschenkt habe. Gina erkannte darin Technik aus Numeria und fand ein leeres Batteriefach. Eine passende, aber entladene Batterie kennt sie aus einem Museum in Korvosa. Wo eine geladene Batterie zu finden ist, was der Griff damit tut und woher Cals Meister von Ginas Sachkenntnis wusste, bleibt offen.
+
 * Die Fragen zum Schicksal von Fox' Eltern und die bisherigen Hinweise sind in [Fox' persönlicher Quest](Quests.md#fox-persönliche-quest-findet-das-schicksal-ihrer-eltern-heraus) gebündelt. Ihr Schicksal bleibt ungeklärt. - 261104
 * Wer verfasste das Notizbuch aus der Ranickfeste, und welche weiteren Zusammenhänge lassen sich daraus erschließen? Es enthält Zweifel am Stammbaum der Lysanders, Treffen, vage Fortschrittsberichte, einen Plan zur Versenkung des "Paradieses" und Skizzen der Ranickfeste. Eine ausführlichere Untersuchung steht aus. Die familienbezogenen Hinweise und Fragen sind in [Fox' persönlicher Quest](Quests.md#fox-persönliche-quest-findet-das-schicksal-ihrer-eltern-heraus) zusammengeführt. - 261104
 * Was greift die Boote auf dem Lehmgrundsee an, und was hat es mit den abendlichen Lichtern am Schimmersumpf auf sich? Nick berichtet von einem mindestens neun Meter langen Wesen mit knöchriger Rückenflosse, das sein Boot entzwei biss. Ein weiteres Boot kehrte nicht zurück. Ob die Angriffe und die Lichter zusammenhängen, ist unbekannt. - 261104
 
   261118: Ein rund neun Meter langer Knochenhecht rammte eine der Fähren und wurde von der Gruppe getötet. Brocc entdeckte im Nebel fluoreszierende magische Fäden und vermutete einen Fluch. Ob die Fäden mit den abendlichen Lichtern oder dem Knochenhecht zusammenhängen und was aus dem anderen Boot wurde, bleibt offen.
 
-* Was ist aus Schwinge, Feder und Rute nach dem Ogerhinterhalt auf Shalelu geworden? Schwinge wurde von einem Speer getroffen, die Wölfe gerieten in ein Netz. Shalelu kennt ihr weiteres Schicksal nicht. Die Wölfe sind auch nicht in Schildkrötenfähre angekommen. - 261028; ergänzt 261104
 * Wie groß sind die Überschwemmungsschäden in Schildkrötenfähre nach dem Ablassen des Wassers aus dem Schädeldamm? Die Gruppe hat die Schleusen selbst geöffnet und Wasser abgelassen. Bei der Rückkehr erkennt sie Wasserschäden, feuchte Stellen und leichte Verwüstungen an einigen Häusern. Thal berichtet von Evakuierungen durch die Schwarzpfeile; das Wasser ist inzwischen zurückgegangen, und das Dorf arbeitet gemeinsam an den Reparaturen. Offen bleibt das genaue Ausmaß der Schäden. - 261028; ergänzt 261104
 * Worauf beziehen sich Morgaines Talent, der besprochene Fluch und das Dreieck in Boudiccas Briefen? Boudicca fand keine geschichtlichen Parallelen zu dem Talent, warnte vor unbekannten negativen Nebenwirkungen von Flüchen und konnte zum Dreieck nichts herausfinden. Eine Verbindung zu Fox oder zum Symbol des zerbrochenen Dreiecks ist nicht bestätigt. - 261028
 * Wer oder was sind die drei unheimlichen Verfolger der Gruppe, und warum folgten sie ihr? Zwei der Kreaturen wurden als Fleischgolems erkannt, die dritte ist ein Skelett mit herausquellenden Eingeweiden und einer langen Zunge. Sie folgten der Gruppe seit dem Gewaltmarsch durch den Kriegwald und griffen am 14.10. gemeinsam mit den Ogern an. Das Skelett und mindestens ein Fleischgolem wurden zerstört; am Ende der Sitzung vom 14.10. kämpfte noch mindestens ein Fleischgolem. Am 21.10. tötete der letzte Fleischgolem Fafnir und wurde anschließend von Kyras zerstört. Herkunft und Beweggründe der Kreaturen sind weiterhin unbekannt. Besonders auffällig war zuvor ihre Reaktion auf Gina, die die Nachhut bildete. - 261007; ergänzt 261014, 261021
@@ -33,6 +47,9 @@
 * Was geschah mit der echten Bewohnerin der Hütte im Splitterbaumtal? Nach dem Tod der Blutvettel brach die magisch veränderte Erscheinung des Hauses zusammen. Zurück blieb eine verwüstete kleine Steinhütte mit Kräutergarten, alchemistischen Resten, Zauberstabrohlingen und Briefen, die auf eine frühere Bewohnerin hindeuten. - 260909
 * Warum befand sich auch auf dem magischen Lichtgürtel aus der verwüsteten Hütte das Symbol des zerbrochenen Dreiecks? - 260909
 * Warum steigen aus Richtung der Ranickfeste große dunkle Rauchwolken auf, und was ist dort seit dem Tod Jakrats geschehen? - 260909
+
+  261125: Bei der Rückkehr zur Feste stieg kein Rauch mehr auf. Fox und Cal fanden weitere tote Oger und den ausgebrannten Bergfried, dessen hölzerne Stockwerke in den Keller gestürzt waren. Stellenweise glimmte es noch. Wie der Brand ausbrach und was nach dem Abzug genau geschah, bleibt offen.
+
 * Was ist nach ihrer Wiederbelebung mit Fox geschehen? Warum stand sie unter fremder Kontrolle, welche Rolle spielte dabei das pinke Licht und ist dieser Einfluss nach dem Tod der Blutvettel vollständig gebrochen? Fox verhält sich wieder wie sie selbst, doch die schwarze Klauenhand und weitere ungewöhnliche Wahrnehmungen blieben zurück. - 260826
 * Wer oder was ist Avaxial genau, warum war er im Schädeldamm gefangen und wohin kehrte er nach seiner Befreiung zurück? - 260826
 * Was ist aus der Schwarzen Maga geworden? Sie wurde beim Öffnen der Schleusen vom Sog zurück in den Stausee gerissen, ihr endgültiges Schicksal ist jedoch unbekannt. - 260826
@@ -44,13 +61,21 @@
 
   261118: Laut Yap traf sich Lamatar regelmäßig mit Myriana im Schimmersumpf. Yap sah ihn vor etwa einem Monat beim Eintreffen zu ihrem letzten bekannten Treffen. Als Yap zurückkam, war Lamatar nicht mehr da. Ob alle Vollmondabwesenheiten diesen Treffen galten und was aus Lamatar wurde, bleibt offen.
 
+  261125: Myriana bestätigte die regelmäßigen Treffen mit ihrem Geliebten und berichtete, dass er ihr beim letzten Treffen von Angreifern genommen wurde. Sie hörte sie vom Großen Haken sprechen; ihr Versuch, Lamatar wiederzuerwecken, wurde durch etwas blockiert. Sein genaues Schicksal und Barls mögliche Beteiligung sind ungeklärt.
+
 * Was beabsichtigten die Oger und der Sichedronkult mit dem Beschuss des Damms: seine Zerstörung, die Befreiung von etwas oder ein anderes Ziel? - 260722
 * Was für einen Ring hatte die Lamiamatriarchin? Der Ring ist grün und mit dem Symbol eines Salamanders verziert. Seine mögliche Verbindung zu den Lysanders wird in [Fox' persönlicher Quest](Quests.md#fox-persönliche-quest-findet-das-schicksal-ihrer-eltern-heraus) verfolgt; sie ist nicht bestätigt. - 260715
 * Was bedeuten die zerbrochenen Dreiecke auf dem Ogerhaken von Jakrat, den Dolchen der Lamiamatriarchin und dem magischen Lichtgürtel aus der Hütte im Splitterbaumtal? - 260715
 * Welche Namen stehen noch auf der Schriftrolle der Lamiamatriarchin außer Kaven und Ralf? - 260715
 * Was wird aus den Ogern in der Ranickfeste? Gewinnt der kleine Oger mit den drei Haaren auf der Beule, den Tobin zum Anführer der Oger ernannt hat, den Kampf um die Nachfolge von Jakrat? - 260715
 
+  261125: Der Oger mit den drei Haaren lag tot am Ort des Hinterhalts auf Shalelu. Bei der kurzen Erkundung der Feste fanden Fox und Cal weitere tote Oger, aber keine Anzeichen einer neuen Besetzung. Was aus den übrigen Ogern wurde und wie der Nachfolgekampf ausging, bleibt offen.
+
 # Beantwortet
+
+* Was ist aus Schwinge, Feder und Rute nach dem Ogerhinterhalt auf Shalelu geworden? Schwinge wurde von einem Speer getroffen, die Wölfe gerieten in ein Netz. Shalelu kennt ihr weiteres Schicksal nicht. Die Wölfe sind auch nicht in Schildkrötenfähre angekommen. - 261028; ergänzt 261104
+
+  261125: Die Gefährten fanden alle drei Wölfe tot am Ort des Hinterhalts und begruben sie mit Broccs Hilfe. Laut Shalelu hatten die Wölfe sie verteidigt, bis sie das Bewusstsein verlor.
 
 * Wer ist der dürre, feenhafte Gast mit kleinen Flügeln, den Jakardros ins Gasthaus bringt, und welches Anliegen hat er? Die Sitzung endet bei seiner freundlichen Begrüßung. - 261111
 

@@ -55,6 +55,7 @@ Oberbürgermeister Haldmeer Grobaras, erhalten am 3. Dezember 2025 (siehe Notize
   * 261104: Die Schwarzpfeile suchen neue Mitglieder und haben in Magnimar Männer, Geld und Baumaterial angefordert; sie rechnen erst in ungefähr einem Monat mit Unterstützung. Sie würden die Gruppe zur Ranickfeste begleiten. Trotz Melins öffentlicher Erklärung, die Feste sei frei, wurde sie seit dem Rückzug nicht erneut überprüft. Melin kündigte Bergung und Wiederaufbau für den nächsten Tag an; begonnen haben diese noch nicht.
   * 261104: Gina stellte Munition her, Kyras beschaffte Weihwasser, eine Schutzschriftrolle und ein neues Kettenhemd. Schwinge, Feder und Rute sind nicht im Dorf angekommen. Die Gruppe erwägt eine Rückkehr zur Feste und eine Suche im Schimmersumpf, hat aber noch keine Reihenfolge festgelegt und bleibt am Sitzungsende beim Dorffest in Schildkrötenfähre.
   * 261118: Die Gruppe stellte die Rückkehr zur Ranickfeste zurück, um zuerst Yap zu helfen. Jakardros, Shalelu und Thal begleiteten sie in den Schimmersumpf.
+  * 261125: Die Gruppe kehrte zur Ranickfeste zurück. Fox und Cal fanden weitere tote Oger, aber bei der kurzen Erkundung keine Anzeichen einer neuen Besetzung. Tobin setzte das verbliebene Tor wieder in die Scharniere. Jakardros und Thal besichtigten die Schäden; Shalelu sagte ihre Hilfe beim Wiederaufbau zu. Die Gruppe schlug in der Feste ihr Nachtlager auf und stellte Wachen auf.
 
 * [x] Überprüft die Gerüchte von Ogern in Schildkrötenfähre.
 
@@ -97,6 +98,7 @@ Tobin / Persönliches Ziel
   * 261028: In Bitterbroich erfuhr die Gruppe, dass "Tobin und seine Gefährten" regelmäßig in Sandspitze aufgeführt und von Gästen Dr. Dranzel zugeschrieben wird. Tobin betrachtet dies als Plagiat.
   * 261028: Tobin schwor bei Fafnirs Seele, Dr. Dranzel dem Vergessen anheimfallen zu lassen. Sein Ziel ist, dass niemand mehr dessen Namen nennt oder liest.
   * 261028: Als ersten öffentlichen Gegenauftritt führte Tobin mit Gina und Kyras die "wahre Version" des bisherigen Stücks auf. Die Gäste applaudierten, verglichen die Aufführung aber weiterhin mit Dr. Dranzel. Der Schwur ist noch nicht erfüllt.
+  * 261125: Tobin und die Gefährten führten im Wohlbekommens ein Heldenepos über den Sieg gegen den Knochenhecht auf. Das Publikum applaudierte und warf Münzen auf die Bühne. Tobin spottete dabei öffentlich über Dr. Dranzels Bücher.
 
 * [ ] Schreibt ein neues Stück über Fafnirs Heldentaten gegen die Oger, das Dr. Dranzels vermeintliches Plagiat verdrängt.
 
@@ -127,6 +129,7 @@ Die Gruppe / Eigenes Ziel
 * [ ] Findet heraus, was Barl Bruchbein am Großen Haken plant, und vereitelt seine Vorhaben.
 
   * Barl führt die Kreeg-Oger an. Er steckt hinter der Eroberung der Ranickfeste und dem Versuch, den Schädeldamm zu zerstören. Seine Absichten sind unklar, aber er gilt als böse Bedrohung. Shalelu berichtete, dass Barl ein gefürchteter Nekromant sei, der unliebsame Oger tötet und als willenlose Zombies wiedererweckt (siehe auch "Rettet Fort Ranik vor den Ogern").
+  * 261125: Myriana berichtete von einem mächtigen Nekromanten am Großen Haken. Ob Barl an den Ereignissen um sie und Lamatar beteiligt war, ist ungeklärt (siehe "Findet Lamatar Bayden").
 
 ## Untersucht Mokmurians Sammlung der Riesen
 
@@ -148,10 +151,13 @@ Yap, erhalten am 18. November 2026
 
 ### Zusammenfassung
 
-* [ ] Findet Myriana und klärt, wie ihr geholfen werden kann.
+* [x] Findet Myriana und klärt, wie ihr geholfen werden kann.
 
   * 261118: Yap bat die Gruppe um Hilfe für seine Herrin, die Nymphe Myriana. Nach ihrem letzten bekannten Treffen mit Lamatar fand er ihren Körper reglos an einem Baum; sie erschien dennoch weiterhin geisterhaft in ihrem Teich.
   * 261118: Die Gruppe folgte Yap über den Lehmgrundsee und auf einem Ziegenpfad in den Schimmersumpf. Am Sitzungsende hörte Cal Hilferufe aus dem Nebel jenseits eines giftgrünen Teichs. Die Gruppe hat die Quelle nicht untersucht und Myriana noch nicht erreicht.
+  * 261125: Die Gruppe fand Myrianas Leichnam und sprach am Weidenweiß mit ihrem Geist. Sie nahm Myrianas Auftrag an und kehrte nach Schildkrötenfähre zurück.
+
+* [ ] Erfüllt Myrianas Bitte um Hilfe für Lamatar (siehe "Findet Lamatar Bayden").
 
 ## Findet Lamatar Bayden
 
@@ -161,11 +167,16 @@ Die Gruppe / Eigenes Ziel
 
 ### Zusammenfassung
 
-* [ ] Sucht den vermissten Kommandanten der Ranickfeste im Schimmersumpf.
+* [x] Geht Lamatars Spur im Schimmersumpf nach.
 
   * Lamatar Bayden hielt sich zur Zeit des Ogerangriffs offenbar wie regelmäßig bei Vollmond im Schimmersumpf auf und gilt seitdem als vermisst. Sein Aufenthaltsort ist ungeklärt (siehe auch "Rettet Fort Ranik vor den Ogern").
   * 261104: Die Schwarzpfeile haben per Brief jemanden für eine magische Suche angefragt, aber noch keine Antwort erhalten. Von Lamatar gibt es weiterhin keine Nachricht. Brocc und Cal befragten den Fischer Nick, der von einem Bootsangriff und abendlichen Lichtern nahe dem Schimmersumpf berichtete; eine Spur zu Lamatar ergab sich nicht.
   * 261118: Yap sah Lamatar vor etwa einem Monat zu einem Treffen mit Myriana im Schimmersumpf kommen. Als Yap zurückkehrte, war Lamatar verschwunden. Die Gruppe ist mit Yap in den Sumpf vorgedrungen; Lamatars Schicksal und Aufenthaltsort sind weiter ungeklärt.
+  * 261125: Laut Myriana wurde Lamatar ihr bei einem Treffen von Angreifern genommen. Vor ihrem Tod hörte sie diese vom Großen Haken sprechen. Ihr Versuch, Lamatar wiederzuerwecken, war blockiert; sein genaues Schicksal bleibt ungeklärt.
+
+* [ ] Findet am Großen Haken heraus, was Lamatar angetan wurde, befreit ihn von seinem Schicksal und bringt Myriana etwas von seinem Körper.
+
+  * 261125: Myriana bat um eine Haarlocke, einen Fingernagel oder etwas Vergleichbares, um Lamatar wiedererwecken zu können. Die Gruppe übernahm den Auftrag. Der Große Haken bleibt nach dem Nachtlager in der Ranickfeste ihr nächstes Ziel; sie ist noch nicht dorthin weitergezogen.
 
 ## Prüft die Ranickfeste auf Bergbares
 
@@ -178,6 +189,7 @@ Die Gruppe / Eigenes Ziel
 * [ ] Prüft, ob sich in der Ranickfeste trotz des Rauchs und möglicher Brandschäden noch Beute bergen lässt.
 
   * Shalelu sah vor ihrer Gefangennahme Rauch an der Ranickfeste. Ob sie ausgebrannt ist, noch brennt oder was den Rauch verursacht hat, ist unbekannt. Die Gruppe will nach Schildkrötenfähre zur Festung zurückkehren.
+  * 261125: Fox und Cal erkundeten die Feste kurz. Die hölzernen Stockwerke des Bergfrieds waren in den Keller gestürzt; stellenweise glimmte es noch. Auf eine gründliche Suche verzichteten sie. Was sich bergen lässt, ist weiterhin offen.
 
 ## Ginas persönliche Quest: Kehrt zur Ruine zurück
 
@@ -219,14 +231,18 @@ Kyras / Persönliches Ziel
 
 ### Zusammenfassung
 
-* [ ] Findet heraus, was der siebenzackige Stern auf Kyras' Oberarm bewirkt, und entfernt die unerwünschte Magie.
+* [x] Entfernt die unerwünschte Magie des siebenzackigen Sterns auf Kyras' Oberarm.
 
   * 261111: Kyras erwachte nach der Nacht mit Irena und Leandell mit dem schwarzen Zeichen und bat Gina, Brocc und Cal um Hilfe. Brocc und Cal erkannten eine schwache, abklingende Aura der Verwandlung; die genaue Veränderung an Kyras bleibt unbekannt. Cals Bannversuch scheiterte an einem widerständigen magischen Kern. Er versprach einen erneuten Versuch am folgenden Tag; dieser steht noch aus.
+  * 261125: Cals erneuter Versuch mit "Magie bannen" gelang. Das Zeichen löste sich von Kyras' Schulter und zerstob.
+
+* [ ] Klärt, was die Markierung bewirkte.
 
 * [ ] Findet Irena und Leandell und klärt, was in der Nacht geschehen ist.
 
   * 261111: Kyras erinnert sich an eine Frauenstimme, der er wie in Trance zutreffende Antworten zur Verteidigung der Ranickfeste und den Fähigkeiten seiner Gefährten gab. Sein Adamantschwert fehlt. Gina befragte den Wirt, und Cal durchsuchte das Zimmer der Frauen ohne weiterführende Spuren. Die beiden sind verschwunden; ihre Identität und ihr Fluchtweg bleiben ungeklärt.
   * 261118: Kyras und Tobin fragten in Schildkrötenfähre nach den beiden. Herrmann verwies sie an eine andere Halbelfin namens Irena, die nicht auf dem Fest gewesen war und keine Spur zu den Gesuchten liefern konnte.
+  * 261125: Kyras fragte im Wohlbekommens erneut nach den beiden, erhielt aber keine neue Spur.
 
 ## Fertigt eine Standarte zum Andenken an Fafnir
 
@@ -240,6 +256,7 @@ Tobin / Persönliches Ziel
 
   * 261111: Tobin bezahlte Bannerstoff und holte ihn am nächsten Morgen ab. Sein Entwurf zeigt Schild, Morgenstern und Zwergenhelm; auf Cals Vorschlag zeichnete er ein heiliges Leuchten um den Schild ein. Fox erkannte darin Fafnir. Tobin möchte Kyras für die Näharbeit gewinnen; die Standarte ist noch nicht genäht. Ein Gruppenname wurde nicht beschlossen.
   * 261118: Kyras sagte zu, die Standarte zu nähen, sobald sich eine ruhige Gelegenheit dazu ergibt. Die Standarte blieb unfertig.
+  * 261125: Kyras nähte nach Tobins Vorlage einen ersten Entwurf. Die Gruppe einigte sich auf den Namen "Lichtbringer" und einen leuchtenden Schild als Zeichen. Tobin stickte Sarenraes Ankh verkehrt herum auf; Kyras besserte Erastils Bogen nach.
 
 ## Findet einen Platz für Anna und Tom
 
@@ -277,6 +294,7 @@ Nick / Hinweis des Fischers in Schildkrötenfähre
   * Nick erzählte außerdem von abendlichen Lichtern am Schimmersumpf und einem weiteren Boot, das nicht zurückgekehrt sei. Seit den Angriffen wagen sich die Fischer nicht mehr auf den See.
   * Nach Nicks Einschätzung ließe sich für einen Versuch, etwas gegen das Monster zu unternehmen, ein Boot finden.
   * 261118: Nick besorgte der Gruppe zwei Schildkrötenfähren unter der Bedingung, dass sie für die Boote bezahlt, falls sie das Ungeheuer nicht besiegt. Die Gruppe erlegte den rund neun Meter langen Knochenhecht, nachdem er eine Fähre gerammt hatte, und nahm Trophäen als Beleg mit. Die Rückkehr zu Nick steht noch aus.
+  * 261125: Cal, Tobin und Kyras meldeten Nick den Sieg. Kyras zeigte ihm einen Zahn des Knochenhechts als Beleg. Nick rief die Fischer im Wohlbekommens zusammen.
 
 ## Rettet Shalelu aus den Händen der Oger
 
@@ -306,6 +324,7 @@ Die Gruppe / Eigenes Ziel
   * 261021: Kyras zerstörte den letzten Fleischgolem, und Cal tötete die Oger-Anführerin Dorella. Der Kampf ist beendet und Shalelu lebt; ihre Befreiung ist abgeschlossen. Sie beteiligte sich am Kampf und half anschließend bei der Versorgung Broccs.
   * 261021: Fafnir wurde nach einem Blitzstrahl Dorellas vom letzten Fleischgolem getötet. Tobins Heilmagie konnte ihn nicht zurückholen. Brocc wurde durch einen weiteren Blitzstrahl lebensgefährlich verletzt, aber von Tobin rechtzeitig geheilt und gerettet. Die Gruppe trauert am Kampfplatz um Fafnir; über das weitere Vorgehen wurde noch nicht entschieden.
   * 261028: Die Gruppe begrub Fafnir auf einem Hügel unter der Erde und nahm gemeinsam Abschied. Danach verließ sie den Kampfplatz und kehrte mit Shalelu über Bitterbroich nach Schildkrötenfähre zurück. Shalelu berichtete vom Ogerhinterhalt und bestätigte, die Haarspur selbst für mögliche Retter hinterlassen zu haben. Das Schicksal von Schwinge, Feder und Rute bleibt unbekannt.
+  * 261125: Am Ort des Hinterhalts fand die Gruppe Schwinge, Feder und Rute tot und bestattete sie.
 
 ### Auftragstext
 
