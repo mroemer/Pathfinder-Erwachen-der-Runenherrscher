@@ -1,3 +1,127 @@
+# Sitzung vom 02. Dezember 2026: Nachtlager, Ted und das Eisskelett
+
+## Wachen in der Ranickfeste
+
+Die Lichtbringer schlagen ihr Nachtlager in den ausgebrannten Ruinen der
+Ranickfeste auf. Kyras übernimmt gemeinsam mit dem schweigsamen Thal die erste
+Wache und bemerkt lediglich Ratten, die sich in der Festung ausgebreitet haben.
+
+Während der zweiten Wache spricht Fox Gina auf deren Moment im Schimmersumpf
+an, als Fox erneut eine Erinnerung Ginas sah und Gina sie "Maren" nannte. Gina
+erzählt, dass sie vor ihrer Zeit mit den Gefährten als bezahlte Begleiterin an
+einer Expedition in eine thassilonische Ruine teilnahm. Während sie selbst nach
+thassilonischer Kunst suchte, ging es anderen um Schätze und dem Anführer um
+Ruhm. Trotz Warnzeichen – darunter Schriftzeichen an den Türen und Trommeln im
+Dunkeln – ließ sich der Anführer nicht aufhalten, und die Gruppe wurde
+vermutlich verschüttet. Gina möchte nach dem Kampf gegen die Oger dorthin
+zurückkehren, um Maren und die anderen zu finden und zu bestatten.
+
+In der dritten Wache spricht Shalelu mit Brocc über ihren Wunsch, den
+Schwarzpfeilen beizutreten. Sie versichert, die Gruppe noch bis zum Großen
+Haken zu begleiten, will danach aber beim Wiederaufbau der Feste helfen und
+etwas Abstand gewinnen, da Brocc bereits fast zweimal und Fafnir tatsächlich
+gestorben ist. Sie bietet Brocc an, mit ihr zu bleiben. Brocc will sie nicht
+von ihren eigenen Plänen abbringen und schlägt vor, die gemeinsame Zeit bis
+dahin zu genießen. Für den Rest der Nacht schützt Brocc sich und Shalelu mit
+einer magischen Schutzkuppel.
+
+Die vierte Wache übernehmen Cal und Tobin. Tobin zeigt sich stolz auf das
+Banner der Lichtbringer und übt lautstark eine Hymne, wodurch die anderen kurz
+aufwachen. Auf Cals Einwand hin erklärt er sich bereit, die Standarte erst dann
+zu zeigen, wenn heimliches Vorgehen nicht mehr nötig ist. Kurz darauf hören sie
+ein hohes Jaulen und entdecken Ratten, die über eine kleine Kreatur herfallen.
+Cal vertreibt die Ratten mit einer Fackel. Darunter liegt ein verletztes,
+kleines, bärenartiges Wesen mit einem kleinen Geweih, das beide an Mako
+erinnert. Tobin heilt es mit *Leichte Wunden heilen*, und beide füttern es mit
+Proviant. Das Wesen fasst Vertrauen, klettert auf Cals Schulter, und Cal nennt
+es **Ted**. Als Tobin bemerkt, dass Gina im Schlaf zuckt, will er sie wecken,
+doch Cal hält ihn davon ab, damit sie schlafen kann.
+
+## Ginas Traum und der kleine Bär
+
+Im Schlaf erlebt Gina ihre frühere Expedition erneut – gemeinsam mit dem
+Anführer Tom, Maren, dem brillentragenden Zauberer Ken und der elfischen
+Waldläuferin Ronda. Nach Kämpfen gegen entstellte, teils goblin- und
+lamiaartige Kreaturen in einer thassilonischen Halle hebelt Tom trotz Ginas
+Bedenken eine große Tür auf. Grünes Licht füllt den Raum, der Boden bricht weg,
+und die anderen stürzen in die Tiefe, während Gina sich gerade noch retten
+kann, bevor die Decke einstürzt. Danach steht im Traum ein ungepflegter,
+dicklicher Mann mit dunklen, fettigen Haaren vor ihr, nennt sie
+"Traumtänzerin" und fordert sie auf, ihre Arbeit zu machen, ehe auch Gina in
+einen Abgrund stürzt und erwacht.
+
+Am Morgen überspielt Gina ihr Aufschrecken mit Husten und einer angeblichen
+"Ogerallergie". Tobin schwört daraufhin Rache gegen alle Oger; die übrigen
+Gefährten sowie Jakardros, Thal und Shalelu schließen sich dem Schwur an. Die
+Gruppe begutachtet Ted. Brocc entdeckt an ihm keine frischen magischen Spuren
+und stellt beim Versuch, mit ihm zu sprechen, fest, dass das Wesen noch sehr
+jung ist und kaum mehr als seinen Namen nachplappern kann. Kyras prüft das noch
+weiche Geweih. Da keine Eltern zu finden sind und niemand das hilflose Wesen in
+der Ruine zurücklassen will, nehmen die Gefährten Ted mit.
+
+## Marsch zum Großen Haken
+
+Die Gruppe bricht zum Großen Haken auf und legt den Weg in zwei Tagen zügig
+zurück. Dank warmer Kleidung und Winterausrüstung bewältigt sie die
+Schneegrenze problemlos. An Fafnirs Grab stellen die Gefährten fest, dass die
+Leichen der dort gefallenen Oger verschwunden sind. Gina erkennt große,
+barfüßige Ogerspuren im Schnee und vermutet, dass der Nekromant Barl die
+Leichen einsammeln ließ. Vom Bergmassiv des Großen Hakens steigt dichter
+schwarzer Rauch auf.
+
+Die Gruppe berät das Vorgehen. Jakardros schätzt, dass sich bis zu sechzig Oger
+in dem Hauptquartier aufhalten könnten, hinzu kommen mögliche Untote. Tobin
+erklärt den Unterschied zwischen willenlosen und intelligenten Untoten. Nach
+einer kurzen Prüfung der Eisdecke führt Jakardros die Gefährten mit Abstand
+über den zugefrorenen See. Als sie am Fuß des Berges einen Höhleneingang,
+mehrere Felsstufen mit hölzernen Kran-Aufzügen und einen untoten Oger beim
+Verladen von Kisten erkennen, weichen sie auf Kyras' und Jakardros' Rat in den
+bewaldeten Uferrand aus.
+
+Cal wirkt *Vor Untoten verstecken* auf neun Mitglieder der Gruppe; nur er
+selbst und Ted bleiben ungeschützt. Kurz darauf nähert sich auf einem
+Trampelpfad eine Patrouille aus vier schwer gerüsteten, lebenden Ogern. Tobin
+erkennt auf ihren geschmiedeten Schwertern das Zeichen des zerbrochenen
+Dreiecks; einer der Oger trägt ein großes Elfenbeinhorn. Die Gruppe bleibt im
+Wald unentdeckt, während Fox von einem Baum aus beobachtet. Ein Oger blickt
+kurz in die Höhle, ehe die Patrouille weiterzieht.
+
+## Die Eishöhle und das Eisskelett
+
+Cal übergibt Ted an Brocc, Tobin verbindet die Gefährten mit *Botschaft*, und
+Cal und Fox schleichen als Vorhut in die Höhle. Ein grob gehauener Gang führt
+hinab in eine große, eisbedeckte Lagerhalle voller Kisten, an deren Decke lange,
+spitze Eiszapfen hängen. Hinter einem Felsen verborgen wirft Cal einen mit
+*Licht* belegten Stein in die Mitte des Raums. Im Lichtschein wird unter dem
+Eis eine große Blutspur sichtbar.
+
+Plötzlich bricht ein von Eis umhülltes, schwarzes, humanoides Skelett mit roten
+Augen aus dem Boden, durchschaut *Vor Untoten verstecken*, verletzt Fox schwer
+und versucht, sie unter das Eis zu ziehen. Fox ruft über *Botschaft* um Hilfe.
+Cal drückt ihr seinen Ionenstein mit gespeicherter *Dimensionstür* in die Hand
+und stärkt sich mit *Heldenmut*. Draußen wirkt Tobin *Gute Hoffnung* auf die
+Übrigen, Brocc gibt Ted an Shalelu weiter und teleportiert sich per
+*Dimensionstür* gemeinsam mit Tobin, Gina und Thal in die Höhle. Durch eine
+ungenaue Einschätzung der Tiefe werden sie aus der Wand geschleudert; Brocc
+stürzt aufs Eis und wird zusätzlich von einem herabfallenden Eiszapfen
+getroffen. Kyras, Jakardros und Shalelu sprinten zu Fuß hinterher.
+
+Im Griff des Skeletts hört Fox eine fremde Stimme in ihrem Kopf, die Hilfe
+anbietet und sich wie ein Fremdkörper in ihrer Seele anfühlt. Sie widersteht
+der Panik, nutzt Cals Ionenstein und teleportiert sich auf eine der Kisten. Das
+Skelett taucht daraufhin ins Eis ab, das sich hinter ihm wieder schließt. Cal
+versucht zweimal vergeblich, den rutschigen Felsen zu erklimmen, und stürzt
+aufs Eis; Gina gelingt der Aufstieg im zweiten Versuch. Beide weichen
+herabfallenden Eiszapfen aus. Tobin klettert auf Kisten, Thal folgt ihm.
+
+Das Skelett taucht kurz wieder auf, greift sich den leuchtenden Stein und hüllt
+die Höhle in Dunkelheit. Kyras erreicht mit einer Fackel den Rand des Eises,
+Brocc wirkt *Fliegen* und steigt in die Höhe, und Fox befestigt eine Ewige
+Fackel auf einer Kiste – dabei hört sie erneut die Stimme in ihrem Kopf, die
+darum bittet, herausgelassen zu werden. Zuletzt packt das Skelett den am Boden
+liegenden Cal von unten aus dem Eis, verletzt ihn mit eisiger Kälte und beginnt,
+ihn ins Eis hinabzuziehen. An diesem Punkt endet die Sitzung.
+
 # Sitzung vom 25. November 2026: Myrianas Bitte und die Lichtbringer
 
 ## Hilferufe im Nebel

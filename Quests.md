@@ -130,6 +130,7 @@ Die Gruppe / Eigenes Ziel
 
   * Barl führt die Kreeg-Oger an. Er steckt hinter der Eroberung der Ranickfeste und dem Versuch, den Schädeldamm zu zerstören. Seine Absichten sind unklar, aber er gilt als böse Bedrohung. Shalelu berichtete, dass Barl ein gefürchteter Nekromant sei, der unliebsame Oger tötet und als willenlose Zombies wiedererweckt (siehe auch "Rettet Fort Ranik vor den Ogern").
   * 261125: Myriana berichtete von einem mächtigen Nekromanten am Großen Haken. Ob Barl an den Ereignissen um sie und Lamatar beteiligt war, ist ungeklärt (siehe "Findet Lamatar Bayden").
+  * 261202: Die Gruppe erreichte nach zweitägigem Marsch den Großen Haken, von dessen Bergmassiv dichter schwarzer Rauch aufsteigt. An Fafnirs Grab waren die Leichen der dort gefallenen Oger verschwunden; barfüßige Ogerspuren führten weg. Am Fuß des Berges entdeckte die Gruppe einen Höhleneingang, hölzerne Kran-Aufzüge über mehrere Felsstufen, untote Oger beim Verladen von Kisten sowie eine schwer gerüstete, lebende Oger-Patrouille mit dem Zeichen des zerbrochenen Dreiecks auf ihren Schwertern. Beim Erkunden der Eishöhle wurden Cal und Fox von einem Eisskelett angegriffen; der Kampf ist am Sitzungsende noch im Gang, und Cal wird vom Skelett ins Eis gezogen.
 
 ## Untersucht Mokmurians Sammlung der Riesen
 
@@ -177,6 +178,7 @@ Die Gruppe / Eigenes Ziel
 * [ ] Findet am Großen Haken heraus, was Lamatar angetan wurde, befreit ihn von seinem Schicksal und bringt Myriana etwas von seinem Körper.
 
   * 261125: Myriana bat um eine Haarlocke, einen Fingernagel oder etwas Vergleichbares, um Lamatar wiedererwecken zu können. Die Gruppe übernahm den Auftrag. Der Große Haken bleibt nach dem Nachtlager in der Ranickfeste ihr nächstes Ziel; sie ist noch nicht dorthin weitergezogen.
+  * 261202: Die Gruppe ist zum Großen Haken aufgebrochen und dort eingetroffen; die Erkundung begann an einer Eishöhle am Fuß des Berges, wo ein Kampf gegen ein Eisskelett ausbrach (siehe "Stoppt Barl Bruchbein"). Zu Lamatar gibt es noch keine neuen Spuren.
 
 ## Prüft die Ranickfeste auf Bergbares
 
@@ -202,6 +204,7 @@ Gina / Persönliches Ziel
 * [ ] Kehrt zu der Ruine zurück, in der Gina ihre frühere Gruppe verlor.
 
   * Gina möchte zu der Ruine zurückkehren, in der sie ihre frühere Gruppe verlor. Ein früherer Gefährte namens Tom wurde bei einem Einsturz verschüttet.
+  * 261202: Gegenüber Fox erzählte Gina, dass sie als bezahlte Begleiterin an einer Expedition in eine thassilonische Ruine teilnahm, bei der ihre Gefährten trotz Warnzeichen (Schriftzeichen an Türen, Trommeln im Dunkeln) weitergingen und vermutlich verschüttet wurden. Sie möchte nach dem Kampf gegen die Oger dorthin zurückkehren, um Maren und die anderen zu finden und zu bestatten. Im Traum erlebte sie die Expedition mit dem Anführer Tom, Maren, dem Zauberer Ken und der elfischen Waldläuferin Ronda erneut.
 
 ## Fox' persönliche Quest: Findet das Schicksal ihrer Eltern heraus
 

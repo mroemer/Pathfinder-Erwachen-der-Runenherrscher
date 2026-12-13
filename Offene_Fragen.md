@@ -1,6 +1,9 @@
 
 # Offene Fragen
 
+* Wer oder was ist das von Eis umhüllte, schwarze Skelett in der Lagerhöhle am Großen Haken, und von wem stammt die große Blutspur unter dem Eis? Das Skelett durchschaute "Vor Untoten verstecken", bewegt sich durch festes Eis und zieht am Sitzungsende Cal hinab. - 261202
+* Woher stammt das kleine, bärenartige Wesen mit Geweih (Ted), das Cal und Tobin in den Ruinen der Ranickfeste fanden, und hat es eine Verbindung zu Mako oder einer anderen Ebene? Brocc fand mit "Magie entdecken" keine frischen magischen Spuren; Ted ist noch sehr jung und kann nicht sprechen. - 261202
+* Wer ist der ungepflegte, dickliche Mann mit dunklen, fettigen Haaren aus Ginas Traum, der sie "Traumtänzerin" nannte und aufforderte, ihre Arbeit zu machen, und was an dem Traum war echte Erinnerung? - 261202
 * Wen meint Myrianas Stimme mit "uns" in dem Flüstern beim Weidenweiß? Die Gefährten nahmen dort ein Band zwischen ihrem Leichnam und dem Teich wahr. - 261125
 * Wer oder was ruft hinter dem giftgrünen Teich im Schimmersumpf um Hilfe? Cal hört die Rufe aus dem Nebel, Kyras hört nichts. Die Gruppe hat die Quelle noch nicht untersucht. - 261118
 
@@ -43,6 +46,8 @@
 
   261118: Als Gina auf dem Ziegenpfad Fox' schwarze Klaue packte, erlebte Fox Ginas Erinnerung an den Einsturz in der Ruine mit. Gina hatte das Freie erreicht, konnte den verschütteten Eingang aber nicht öffnen. Die Ursache der Erinnerungsübertragung bleibt ungeklärt.
 
+  261202: Im Griff des Eisskeletts und kurz darauf erneut beim Hervorholen ihrer Ewigen Fackel hörte Fox eine fremde Stimme in ihrem Kopf ("Lass mich helfen!", "Lass mich raus. Ich kann dir helfen."), begleitet von einem ihr bekannt vorkommenden Lachen und dem Gefühl eines Fremdkörpers in ihrer Seele. Sie ging nicht auf das Angebot ein.
+
 * Warum nimmt Fox neben ihrem eigenen Herzschlag einen zweiten, teilweise synchronen Rhythmus wahr, und hängt dies mit ihrer Wiederbelebung oder der Klauenhand zusammen? - 260909
 * Was geschah mit der echten Bewohnerin der Hütte im Splitterbaumtal? Nach dem Tod der Blutvettel brach die magisch veränderte Erscheinung des Hauses zusammen. Zurück blieb eine verwüstete kleine Steinhütte mit Kräutergarten, alchemistischen Resten, Zauberstabrohlingen und Briefen, die auf eine frühere Bewohnerin hindeuten. - 260909
 * Warum befand sich auch auf dem magischen Lichtgürtel aus der verwüsteten Hütte das Symbol des zerbrochenen Dreiecks? - 260909
@@ -66,6 +71,8 @@
 * Was beabsichtigten die Oger und der Sichedronkult mit dem Beschuss des Damms: seine Zerstörung, die Befreiung von etwas oder ein anderes Ziel? - 260722
 * Was für einen Ring hatte die Lamiamatriarchin? Der Ring ist grün und mit dem Symbol eines Salamanders verziert. Seine mögliche Verbindung zu den Lysanders wird in [Fox' persönlicher Quest](Quests.md#fox-persönliche-quest-findet-das-schicksal-ihrer-eltern-heraus) verfolgt; sie ist nicht bestätigt. - 260715
 * Was bedeuten die zerbrochenen Dreiecke auf dem Ogerhaken von Jakrat, den Dolchen der Lamiamatriarchin und dem magischen Lichtgürtel aus der Hütte im Splitterbaumtal? - 260715
+
+  261202: Tobin erkannte dasselbe Zeichen des zerbrochenen Dreiecks auch auf den geschmiedeten Schwertern einer schwer gerüsteten Oger-Patrouille am Großen Haken.
 * Welche Namen stehen noch auf der Schriftrolle der Lamiamatriarchin außer Kaven und Ralf? - 260715
 * Was wird aus den Ogern in der Ranickfeste? Gewinnt der kleine Oger mit den drei Haaren auf der Beule, den Tobin zum Anführer der Oger ernannt hat, den Kampf um die Nachfolge von Jakrat? - 260715
 
