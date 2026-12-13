@@ -1,3 +1,148 @@
+# Sitzung vom 09. Dezember 2026: Der Kampf im Eis und der Aufstieg zum Großen Haken
+
+## Erinnerung und Kampf gegen das Eisskelett
+
+Zu Beginn der Sitzung erlebt Fox noch die Erinnerung des Eisskeletts aus ihrer
+vorherigen Berührung mit. Durch die Augen eines Mannes mit kräftigen, von
+Handarbeit gezeichneten Händen sitzt sie beim Eisfischen auf dem friedlichen,
+zugefrorenen See vor dem noch rauchlosen Großen Haken. Als etwas ungewöhnlich
+Starkes an der Angel zieht, hofft der Mann auf einen großen Fang für Frau und
+Kinder, zieht jedoch eine schwarze, skelettierte Hand aus dem Loch. Ein Skelett
+mit roten Augen packt ihn und zieht ihn tief ins Eis, wo seine Schreie verhallen
+und er unter dem Blick der roten Augen erstickt. Fox behält einen klaren Kopf
+und widersteht erneut dem Einfluss der fremden Stimme in ihrem Inneren.
+
+Im blauen Schein von Fox' Ewiger Fackel bemerken die Gefährten, dass das
+Skelett den am Boden liegenden Cal ins Eis zieht. Cal ruft um Hilfe und
+aktiviert seine Richtersprüche, findet auf dem rutschigen Boden aber keinen
+Halt. Tobin stimmt über *Botschaft* leise ein Summen des Mutes an, um keine
+Eiszapfen auszulösen, und stärkt die Gefährten mit *Feste Hoffnung*. Vom Felsen
+aus schießt Gina gezielt auf die skelettierten Hände, durchbohrt einen
+Unterarm und zwingt das Wesen, Cal loszulassen und im Eis abzutauchen. Das Echo
+des Schusses löst jedoch Eiszapfen von der Decke, die unter anderem Brocc
+treffen. Thal eilt über das Eis bis zum Felsen und mahnt Gina leise, nicht
+weiter zu schießen. Sowohl Gina als auch der inzwischen gemeinsam mit Shalelu
+und Jakardros nachgerückte Kyras werfen Cal ein Seil zu.
+
+Brocc fliegt näher, erspäht kurz die roten Augen unter dem Eis und wirft einen
+*Feuerball* auf die Stelle. Die Flammen schmelzen die Eishülle um das Wesen,
+setzen ihm schwer zu und entlocken ihm einen menschlich klingenden Schrei;
+herabfallende Eiszapfen treffen dabei erneut Brocc. Fox nimmt ihre Ewige Fackel
+mit und läuft über das Eis näher heran. Plötzlich greift das Skelett erneut
+nach dem am Boden liegenden Cal, verletzt ihn mit seinen Klauen schwer und
+schlägt ihn bewusstlos. Als Cal erneut im Eis zu versinken droht, eilt Tobin
+aufs Eis und hält einen Heilzauber bereit, während Gina ein zweites Mal gezielt
+die Klauen trifft und das Wesen zum Loslassen zwingt. Thal trägt den
+bewusstlosen Cal zu Tobin, der ihn mit *Leichte Wunden heilen* wieder zu
+Bewusstsein bringt; auf Cals Körper bleiben eisige Handabdrücke zurück.
+
+Shalelu klettert am Seil zu Gina auf den Felsen, Jakardros wartet auf dem Eis
+auf das nächste Auftauchen des Gegners, und Kyras steckt seine Fackel neben Cal
+ins Eis. Ein zweiter *Feuerball* Broccs schmilzt weiteres Eis fort und setzt
+eine Hand des Skeletts in Brand, das die brennende Hand abschlägt und kurz
+sichtbar wird. Fox springt von ihrer Kiste, täuscht das Wesen mit einer Finte
+und trifft es mit ihrem Dolch, wird im Gegenzug aber selbst gepackt und schwer
+verletzt. Cal ruft eine *Waffe des Glaubens* herbei, die jedoch an den Knochen
+abprallt. Tobin wirkt *Hast* auf die Gefährten außer Brocc und klettert mit
+Shalelus Hilfe auf den Felsen. Gina ruft alle vom Eis herunter, schießt Fox mit
+einem weiteren gezielten Schuss frei und landet dank *Hast* sofort einen
+zweiten, verletzenden Treffer auf das abtauchende Skelett. Jakardros und Thal
+ziehen sich auf die Kisten zurück, und Kyras hebt den geschwächten Cal auf den
+Felsen in Sicherheit, ehe er in Kampfrausch auf dem Eis Stellung bezieht.
+
+Brocc lässt Schlammtentakel aus dem Boden schießen, die das Wesen im Eis jedoch
+nicht fassen können. Fox zieht sich auf eine Kiste zurück und trinkt einen
+Heiltrank. Das Skelett gleitet unter Kyras hindurch und erhebt sich hinter ihm
+in voller Größe in seiner Eishülle. Tobin, Fox und Gina bemerken es rechtzeitig
+und warnen Kyras. Kyras wirbelt herum und schlägt mit einem gewaltigen
+Doppeltreffer durch Eis und Oberkörper des Skeletts, trennt dessen Wirbelsäule
+durch und zerstört es. Die Eishülle schmilzt und bricht zusammen; auf Fox'
+Drängen häufen die Gefährten die Knochen an und verbrennen sie.
+
+## Die Vorräte der Lagerhöhle
+
+Bei den Überresten des Skeletts finden die Gefährten Beutel mit 1.550
+Goldmünzen, geschnittene Blutsteine sowie nicht schmelzende Kristalle aus
+Fiend-Eis. Die Kisten in der Höhle enthalten vor allem Waffen und Rüstungen,
+die selbst für Oger zu groß sind; Brocc erkennt sie als Ausrüstung für Riesen.
+Jakardros vermutet, dass hier eine Armee bewaffnet werden soll.
+
+Zwischen den Vorräten entdecken die Gefährten zudem magische Ausrüstung und
+Verbrauchsgüter: *Stiefel des Winters*, eine Fliegerbrille, einen *Umhang der
+Resistenz +2*, einen *Ring des Schutzes*, einen Zauberstab *Mittelschwere
+Wunden heilen*, zehn Frostpfeile, Schriftrollen gegen Gifte sowie Gegengift-
+und Anti-Plagen-Tränke. Gina setzt die Brille neugierig auf, bemerkt ihre
+deutlich geschärfte Wahrnehmung und behält sie. Um den *Umhang der Resistenz
++2* ringen Fox und Cal kurz miteinander, bis sie sich auf ein
+Schnick-Schnack-Schnuck einigen, das Cal gewinnt; Fox gibt ihm zudem seinen
+Ionenstein zum Wiederaufladen zurück. Tobin probiert die *Stiefel des Winters*
+aus, bemerkt, dass sie auf Eis sicheren Halt geben, im Schnee keine Spuren
+hinterlassen und vor Kälte schützen, und überlässt sie schließlich Fox. Brocc
+heilt Fox, Cal und sich selbst mit seinem fast leeren Heilzauberstab und nimmt
+den neuen Stab sowie den Schutzring an sich; Shalelu erhält die Frostpfeile,
+Kyras nimmt Gegengift und einen Anti-Plagen-Trank.
+
+Die Gruppe überlegt, die Riesenwaffen im Eis zu versenken oder die Höhle zum
+Einsturz zu bringen, verwirft dies jedoch vorerst, um die Besatzer nicht zu
+alarmieren. Stattdessen schließen sie die Kisten wieder und verwischen mit Fox'
+Hilfe ihre Spuren, um sich der Vorräte gegebenenfalls auf dem Rückweg
+anzunehmen.
+
+## Gefangene aus Bitterbroich und elfische Söldner
+
+Auf dem Weg zum Höhlenausgang hören die Gefährten draußen schwere Schritte,
+einen Sturz im Schnee und aufgebrachte Stimmen. Gina erkennt die Stimme der
+Wirtin **Helga** aus Bitterbroich, die jemanden in Schutz nimmt, sowie den
+Elfen **Baldur** und die elfischen Stimmen der beiden Frauen, die beim Fest in
+Schildkrötenfähre mit Kyras getanzt hatten.
+
+Cal schleicht vor und wirkt *Sprachen verstehen*, um das elfische Gespräch zu
+belauschen. Die beiden Sprecherinnen beklagen, dies solle ihr letzter Auftrag
+sein: Gegen das Entführen eines Dorfes hätten sie nichts einzuwenden, doch sie
+wollten nicht riskieren, selbst als Untote wiederbelebt zu werden, und planen,
+unangekündigt abzuziehen. Eine von ihnen schwärmt zudem von ihrem neuen
+schwarzen Schwert, mit dem sie einen Halbling gefällt habe. Kurz darauf ächzt
+die benachbarte Kranplattform und fährt mit der Gruppe nach oben. Gina und Cal
+berichten den anderen von den Gefangenen aus Bitterbroich, den mutmaßlich
+elfischen Söldnern und dem schwarzen Schwert, das Kyras sofort als sein
+gestohlenes Schwert erkennt.
+
+## Aufstieg in den Kisten zum Großen Haken
+
+Draußen sieht Cal neben zahlreichen großen Spuren sieben bis acht kleinere im
+Schnee; am Fuß der Felswand ist die Luft rein. Die Gefährten streiten kurz über
+ihr Vorgehen: Gina möchte den Entführten aus Bitterbroich helfen und Barl
+aufhalten, während Kyras einwendet, ihr Auftrag sei Lamatar Bayden und sie
+seien gegen vierzig bis fünfzig Oger in der Unterzahl. Shalelu erinnert an den
+gemeinsamen Schwur in der Ranickfeste, und Jakardros betont, dass der Tod des
+Anführers die Oger wieder in rivalisierende Kämpfe stürzen werde.
+
+Bevor sie sich für den Ziegenpfad entscheiden können, senkt sich die
+Kranplattform wieder herab. Um nicht auf offenem Feld gesehen zu werden,
+klettern die Gefährten sowie Shalelu, Jakardros und Thal rasch in die
+bereitstehenden Kisten am Hochpfeil. Kyras fügt sich nur widerwillig und setzt
+sich hinter ein Loch in seiner Kiste, um hinausspähen zu können. Als er sich
+weigert, sich besser zu verstecken, wirkt Tobin *Unsichtbarkeit* auf ihn –
+sehr zum Ärger Kyras', der sich aber still verhält, sobald die Fahrt beginnt.
+
+Willenlose untote Oger ziehen die schweren Kisten ohne Argwohn auf die
+Plattformen und befördern sie über mehrere Felsstufen und Kräne hinweg vier bis
+fünf Stunden lang den Großen Haken hinauf. Sowohl *Unsichtbarkeit* als auch
+Cals früherer Schutz vor Untoten laufen während des langen Aufstiegs ab. Tobin
+sitzt in einer Kiste mit offenbar geplünderten, halb gefrorenen Vorräten wie
+Brot und Käse und bedient sich unterwegs daran.
+
+Schließlich werden die Kisten oben vor einer breiten, rauchigen Höhlenöffnung
+unter einem Felsüberhang von der letzten Plattform geschoben. Dahinter brennt
+ein Feuer, und zwei schwer gerüstete, lebende Oger mit eingravierten Zeichen
+und Ogerhaken halten Wache. Brocc und Tobin verstehen ihr Gespräch auf
+Riesisch: Die Oger klagen über die Untoten – darunter offenbar frühere
+Kameraden –, über Angst, Nahrungsmangel und ihren verhassten Anführer, ziehen
+den Wachdienst aber der Arbeit in den Minen und Schmieden vor. Plötzlich
+unterbricht einer der beiden Oger das Gespräch, dreht sich zu der Kiste um, aus
+der Kyras herausschaut, und ruft: "Hey du!" Der untote Oger, der Kyras' Kiste
+schiebt, hält inne. An diesem Punkt endet die Sitzung.
+
 # Sitzung vom 02. Dezember 2026: Nachtlager, Ted und das Eisskelett
 
 ## Wachen in der Ranickfeste

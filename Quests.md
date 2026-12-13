@@ -131,6 +131,11 @@ Die Gruppe / Eigenes Ziel
   * Barl führt die Kreeg-Oger an. Er steckt hinter der Eroberung der Ranickfeste und dem Versuch, den Schädeldamm zu zerstören. Seine Absichten sind unklar, aber er gilt als böse Bedrohung. Shalelu berichtete, dass Barl ein gefürchteter Nekromant sei, der unliebsame Oger tötet und als willenlose Zombies wiedererweckt (siehe auch "Rettet Fort Ranik vor den Ogern").
   * 261125: Myriana berichtete von einem mächtigen Nekromanten am Großen Haken. Ob Barl an den Ereignissen um sie und Lamatar beteiligt war, ist ungeklärt (siehe "Findet Lamatar Bayden").
   * 261202: Die Gruppe erreichte nach zweitägigem Marsch den Großen Haken, von dessen Bergmassiv dichter schwarzer Rauch aufsteigt. An Fafnirs Grab waren die Leichen der dort gefallenen Oger verschwunden; barfüßige Ogerspuren führten weg. Am Fuß des Berges entdeckte die Gruppe einen Höhleneingang, hölzerne Kran-Aufzüge über mehrere Felsstufen, untote Oger beim Verladen von Kisten sowie eine schwer gerüstete, lebende Oger-Patrouille mit dem Zeichen des zerbrochenen Dreiecks auf ihren Schwertern. Beim Erkunden der Eishöhle wurden Cal und Fox von einem Eisskelett angegriffen; der Kampf ist am Sitzungsende noch im Gang, und Cal wird vom Skelett ins Eis gezogen.
+  * 261209: Die Gefährten besiegten das Eisskelett in der Lagerhöhle und verbrannten seine Knochen. In den Kisten fanden sie Waffen und Rüstungen in Riesengröße, ließen die Vorräte aber vorerst unberührt und verwischten ihre Spuren, um die Besatzer nicht zu alarmieren. Am Höhlenausgang bemerkten sie, wie Gefangene aus Bitterbroich (darunter Helga und Baldur) unter Beteiligung von Irena und Leandell per Kranplattform hinaufgebracht wurden. Die Gruppe sowie Shalelu, Jakardros und Thal versteckten sich anschließend in Kisten und ließen sich von untoten Ogern vier bis fünf Stunden lang über mehrere Kranplattformen bis vor die rauchige Höhlenöffnung des Großen Hakens transportieren. Dort belauschten Brocc und Tobin zwei schwer gerüstete, lebende Ogerwachen, die über die Untoten, Angst, Nahrungsmangel, Minen- und Schmiedearbeit sowie ihren verhassten Anführer klagten. Am Sitzungsende bemerkte einer der Oger Kyras in seiner Kiste.
+
+* [ ] Rettet die entführten Bewohner von Bitterbroich am Großen Haken.
+
+  * 261209: Am Fuß des Großen Hakens wurden Gefangene aus Bitterbroich – darunter die Wirtin Helga und der Elf Baldur – per Kranplattform den Berg hinaufgebracht; im Schnee fanden sich sieben bis acht kleinere Spuren neben zahlreichen großen. Gina drängte darauf, den Entführten zu helfen; ihr genauer Verbleib am Großen Haken ist bislang unbekannt.
 
 ## Untersucht Mokmurians Sammlung der Riesen
 
@@ -179,6 +184,7 @@ Die Gruppe / Eigenes Ziel
 
   * 261125: Myriana bat um eine Haarlocke, einen Fingernagel oder etwas Vergleichbares, um Lamatar wiedererwecken zu können. Die Gruppe übernahm den Auftrag. Der Große Haken bleibt nach dem Nachtlager in der Ranickfeste ihr nächstes Ziel; sie ist noch nicht dorthin weitergezogen.
   * 261202: Die Gruppe ist zum Großen Haken aufgebrochen und dort eingetroffen; die Erkundung begann an einer Eishöhle am Fuß des Berges, wo ein Kampf gegen ein Eisskelett ausbrach (siehe "Stoppt Barl Bruchbein"). Zu Lamatar gibt es noch keine neuen Spuren.
+  * 261209: Nach dem Sieg über das Eisskelett gelangte die Gruppe in Kisten über die Kranplattformen bis zum Höhleneingang am Großen Haken (siehe "Stoppt Barl Bruchbein"). Zu Lamatar gibt es weiterhin noch keine neuen Spuren.
 
 ## Prüft die Ranickfeste auf Bergbares
 
@@ -246,20 +252,7 @@ Kyras / Persönliches Ziel
   * 261111: Kyras erinnert sich an eine Frauenstimme, der er wie in Trance zutreffende Antworten zur Verteidigung der Ranickfeste und den Fähigkeiten seiner Gefährten gab. Sein Adamantschwert fehlt. Gina befragte den Wirt, und Cal durchsuchte das Zimmer der Frauen ohne weiterführende Spuren. Die beiden sind verschwunden; ihre Identität und ihr Fluchtweg bleiben ungeklärt.
   * 261118: Kyras und Tobin fragten in Schildkrötenfähre nach den beiden. Herrmann verwies sie an eine andere Halbelfin namens Irena, die nicht auf dem Fest gewesen war und keine Spur zu den Gesuchten liefern konnte.
   * 261125: Kyras fragte im Wohlbekommens erneut nach den beiden, erhielt aber keine neue Spur.
-
-## Fertigt eine Standarte zum Andenken an Fafnir
-
-### Auftraggeber
-
-Tobin / Persönliches Ziel
-
-### Zusammenfassung
-
-* [ ] Fertigt die Standarte für die Gruppe.
-
-  * 261111: Tobin bezahlte Bannerstoff und holte ihn am nächsten Morgen ab. Sein Entwurf zeigt Schild, Morgenstern und Zwergenhelm; auf Cals Vorschlag zeichnete er ein heiliges Leuchten um den Schild ein. Fox erkannte darin Fafnir. Tobin möchte Kyras für die Näharbeit gewinnen; die Standarte ist noch nicht genäht. Ein Gruppenname wurde nicht beschlossen.
-  * 261118: Kyras sagte zu, die Standarte zu nähen, sobald sich eine ruhige Gelegenheit dazu ergibt. Die Standarte blieb unfertig.
-  * 261125: Kyras nähte nach Tobins Vorlage einen ersten Entwurf. Die Gruppe einigte sich auf den Namen "Lichtbringer" und einen leuchtenden Schild als Zeichen. Tobin stickte Sarenraes Ankh verkehrt herum auf; Kyras besserte Erastils Bogen nach.
+  * 261209: Am Fuß des Großen Hakens erkannte Gina die elfischen Stimmen der beiden Frauen, als Gefangene aus Bitterbroich per Kranplattform hinaufgebracht wurden. Cal belauschte ihr Gespräch mit "Sprachen verstehen": Sie arbeiten offenbar als Söldnerinnen, waren an der Entführung von Dorfbewohnern beteiligt und planen, vor einer möglichen Wiederbelebung als Untote unangekündigt abzuziehen. Eine der beiden prahlte mit einem neuen schwarzen Schwert, das Kyras als sein gestohlenes Schwert erkannte.
 
 ## Findet einen Platz für Anna und Tom
 
@@ -282,6 +275,20 @@ Wir haben folgende Optionen vorgeschlagen
 * Anna und Tom wünschen sich Sicherheit und Essen. Sie wurden über ihre Optionen aufgeklärt und waren zuletzt in der Taverne in Werftweg mit 50 Silbermünzen als Überbrückung bis sie sich entschieden haben. - (siehe Notizen 10. Dezember 2025)
 
 # Abgeschlossene Quests
+
+## Fertigt eine Standarte zum Andenken an Fafnir
+
+### Auftraggeber
+
+Tobin / Persönliches Ziel
+
+### Zusammenfassung
+
+* [x] Fertigt die Standarte für die Gruppe.
+
+  * 261111: Tobin bezahlte Bannerstoff und holte ihn am nächsten Morgen ab. Sein Entwurf zeigt Schild, Morgenstern und Zwergenhelm; auf Cals Vorschlag zeichnete er ein heiliges Leuchten um den Schild ein. Fox erkannte darin Fafnir. Tobin möchte Kyras für die Näharbeit gewinnen; die Standarte ist noch nicht genäht. Ein Gruppenname wurde nicht beschlossen.
+  * 261118: Kyras sagte zu, die Standarte zu nähen, sobald sich eine ruhige Gelegenheit dazu ergibt. Die Standarte blieb unfertig.
+  * 261125: Kyras nähte nach Tobins Vorlage einen ersten Entwurf und stellte die Standarte für Tobin fertig. Die Gruppe einigte sich auf den Namen "Lichtbringer" und einen leuchtenden Schild als Zeichen. Tobin stickte Sarenraes Ankh verkehrt herum auf; Kyras besserte Erastils Bogen noch am selben Abend nach.
 
 ## Nicks Warnung
 

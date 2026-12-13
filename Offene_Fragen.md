@@ -1,7 +1,12 @@
 
 # Offene Fragen
 
+* Warum wurden Bewohner aus Bitterbroich – darunter die Wirtin Helga und der Elf Baldur – entführt und zum Großen Haken gebracht, und wie viele Dorfbewohner sind betroffen? Laut dem belauschten Gespräch der elfischen Söldnerinnen waren sie an der Entführung eines Dorfes beteiligt, wobei eine von ihnen einen Halbling mit Kyras' schwarzem Schwert gefällt habe; im Schnee waren sieben bis acht kleinere Spuren zu sehen. - 261209
+* Für wen werden in der Lagerhöhle am Großen Haken Waffen und Rüstungen in Riesengröße gelagert, und was genau produzieren die Oger in den Minen und Schmieden des Berges? Brocc erkannte die Ausrüstung als zu groß für Oger und passend für Riesen; Jakardros vermutete die Bewaffnung einer Armee. Die Gruppe ließ die Kisten vorerst unberührt, um die Besatzer nicht zu alarmieren. - 261209
 * Wer oder was ist das von Eis umhüllte, schwarze Skelett in der Lagerhöhle am Großen Haken, und von wem stammt die große Blutspur unter dem Eis? Das Skelett durchschaute "Vor Untoten verstecken", bewegt sich durch festes Eis und zieht am Sitzungsende Cal hinab. - 261202
+
+  261209: Fox erlebte die Erinnerung des Wesens mit: Ein Mann beim Eisfischen auf dem See vor dem noch rauchlosen Großen Haken wurde von einem rotäugigen Skelett ins Eis gezogen und erstickte dort. Im Kampf zerstörte Kyras das Eisskelett, und die Gefährten verbrannten seine Knochen. Was genau das Wesen war und von wem die Blutspur unter dem Eis stammt, blieb ungeklärt.
+
 * Woher stammt das kleine, bärenartige Wesen mit Geweih (Ted), das Cal und Tobin in den Ruinen der Ranickfeste fanden, und hat es eine Verbindung zu Mako oder einer anderen Ebene? Brocc fand mit "Magie entdecken" keine frischen magischen Spuren; Ted ist noch sehr jung und kann nicht sprechen. - 261202
 * Wer ist der ungepflegte, dickliche Mann mit dunklen, fettigen Haaren aus Ginas Traum, der sie "Traumtänzerin" nannte und aufforderte, ihre Arbeit zu machen, und was an dem Traum war echte Erinnerung? - 261202
 * Wen meint Myrianas Stimme mit "uns" in dem Flüstern beim Weidenweiß? Die Gefährten nahmen dort ein Band zwischen ihrem Leichnam und dem Teich wahr. - 261125
@@ -23,6 +28,8 @@
   261118: Herrmann verwies Kyras und Tobin an eine andere Halbelfin namens Irena. Sie war nicht beim Fest und konnte ihnen keinen Hinweis auf die beiden Gesuchten geben.
 
   261125: Kyras fragte im Wohlbekommens erneut nach den beiden. Ein Gast hatte sie gesehen, kannte sie aber nicht. Es ergab sich keine neue Spur.
+
+  261209: Am Fuß des Großen Hakens erkannte Gina die elfischen Stimmen der beiden Frauen, als Gefangene aus Bitterbroich per Kranplattform hinaufgebracht wurden. Cal belauschte ihr Gespräch mit "Sprachen verstehen": Sie arbeiten offenbar als Söldnerinnen, waren an der Entführung von Dorfbewohnern beteiligt, wollen aber vor einer möglichen Wiederbelebung als Untote unangekündigt abziehen. Eine der beiden prahlte mit einem neuen schwarzen Schwert, das Kyras als sein gestohlenes Schwert erkannte. Ihre wahre Identität und ihr weiterer Verbleib bleiben offen.
 
 * Warum trägt ungefähr die Hälfte der Festgäste in Schildkrötenfähre Sihedron-Tätowierungen? Gina erkannte die Zeichen im offenbar einheimischen Publikum; eine nähere Untersuchung steht aus. - 261104
 * Wer ist die Cal vertraute magische Erscheinung an der Bar, und was bewirkt ihr Geschenk aus Numeria? Der Mann übergab ihm einen Schwertgriff ohne Klinge und Handschutz, aber mit einem Knopf. Seine Identität und die Funktion des Gegenstands wurden nicht ausdrücklich geklärt. - 261104
@@ -47,6 +54,8 @@
   261118: Als Gina auf dem Ziegenpfad Fox' schwarze Klaue packte, erlebte Fox Ginas Erinnerung an den Einsturz in der Ruine mit. Gina hatte das Freie erreicht, konnte den verschütteten Eingang aber nicht öffnen. Die Ursache der Erinnerungsübertragung bleibt ungeklärt.
 
   261202: Im Griff des Eisskeletts und kurz darauf erneut beim Hervorholen ihrer Ewigen Fackel hörte Fox eine fremde Stimme in ihrem Kopf ("Lass mich helfen!", "Lass mich raus. Ich kann dir helfen."), begleitet von einem ihr bekannt vorkommenden Lachen und dem Gefühl eines Fremdkörpers in ihrer Seele. Sie ging nicht auf das Angebot ein.
+
+  261209: Aus der Berührung des Eisskeletts erlebte Fox dessen letzte menschliche Erinnerung beim Eisfischen mit und widerstand erneut dem Einfluss der fremden Stimme in ihrem Inneren.
 
 * Warum nimmt Fox neben ihrem eigenen Herzschlag einen zweiten, teilweise synchronen Rhythmus wahr, und hängt dies mit ihrer Wiederbelebung oder der Klauenhand zusammen? - 260909
 * Was geschah mit der echten Bewohnerin der Hütte im Splitterbaumtal? Nach dem Tod der Blutvettel brach die magisch veränderte Erscheinung des Hauses zusammen. Zurück blieb eine verwüstete kleine Steinhütte mit Kräutergarten, alchemistischen Resten, Zauberstabrohlingen und Briefen, die auf eine frühere Bewohnerin hindeuten. - 260909
