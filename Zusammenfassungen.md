@@ -1,3 +1,166 @@
+# Sitzung vom 16. Dezember 2026: Im Inneren des Großen Hakens
+
+## Einlass in den Großen Haken und Begegnung mit Morgaine
+
+Unmittelbar vor dem Höhleneingang nähert sich einer der beiden lebenden
+Wachoger misstrauisch der Kiste, in der Kyras allein sitzt, während der zweite
+Oger am Lagerfeuer bereits die Hand an sein Alarmhorn legt. Über Tobins
+*Botschaft* fragt Fox nach der Lage, und Kyras macht sich bereit,
+herauszuspringen und das Horn zu verhindern. Bevor er angreifen kann, lenkt
+ein schwarzer Rabe beide Oger ab, die hungrig hinter dem Vogel herrennen und
+das Horn zurücklassen. Kyras verstopft sein Guckloch mit Stoff und verhält sich
+still, sodass die untoten Oger nach und nach alle Kisten in die dunkle, nach
+Ruß und Rauch riechende Höhle tragen.
+
+In einer großen, von Feuern und Fackeln erleuchteten Höhlenkammer hebt eine
+sehr blasse, abgemagerte Elfe in Lumpen mit einem ledernen Halsband –
+**Morgaine** – vorsichtig den Deckel von Kyras' Kiste. In der Halle stehen
+reglose untote Oger, Skelette und Rüstungen hängen an den Wänden, und zahlreiche
+ausgemergelte Oger – darunter auch Ogergeistliche mit Schrumpfköpfen und
+Symbolen – schlafen auf Fellen, bewacht vom korpulenten Aufseher **Kupfer** mit
+einer stahlbesetzten Peitsche. Neben dem Eingang führen ein verrauchter Gang zur
+Schmiede und zwei Gänge zu den Minen, über denen rote Fässer in hölzernen
+Deckenstützen samt Wandhebeln zum Sprengen angebracht sind. Als Kupfer
+misstrauisch herantritt, deckt Morgaine Kyras geistesgegenwärtig, indem sie
+vorgibt, die Waffen- und Rüstungslieferung zu prüfen; Kyras reicht ihr heimlich
+Ausrüstung an, bis Kupfer abdreht und sich der Essenskiste widmet, in der Tobin
+und Gina stecken.
+
+Die hungrigen Oger erwachen und drängen zur Kiste. Tobin wirkt *Unsichtbarkeit*
+auf sich und Gina. Um eine Ablenkung zu schaffen, lässt Morgaine heimlich mit
+einer *Geisterhand* eine angenagelte Rüstung klappern, wird dabei jedoch von
+Kupfer ertappt. Der Aufseher reißt den Deckel der Essenskiste ab, greift sich
+Tobins angebissenen Käse und gibt die Kiste anschließend für die Oger frei, die
+sich prügelnd über die Vorräte hermachen. Gina und Tobin entkommen unbemerkt
+aus der Kiste; im Vorbeigehen steckt Gina das am Boden liegende Alarmhorn ein,
+das mit ihr unsichtbar wird. Im Getümmel heben Fox und Cal gemeinsam ihren
+Deckel an und schleichen hinter Felsen in Deckung, gefolgt von Brocc und
+Shalelu. Nur Jakardros und Thal bleiben vorerst in ihrer von Ogern umringten
+Holzkiste zurück. Als Morgaine versucht, Kyras hinter einem hochgehaltenen
+Kistendeckel aus der Halle zu schleusen, bemerkt Kupfer das seltsame Verhalten
+und zwingt sie mit Peitschenknallen, den Deckel fallen zu lassen. Cal schleicht
+unbemerkt unter ein Fell am Boden heran und wirkt *Unsichtbarkeit* auf Kyras,
+sodass dieser rechtzeitig verschwindet und Morgaine beim Ablegen des Deckels
+allein dasteht.
+
+Hinter den Felsen sprechen die Gefährten leise mit Morgaine, und Brocc bindet
+sie über *Botschaft* ein. Sie berichtet von der Schmiede, den mit Fallen
+gesicherten Minen sowie einer blauhäutigen Vettel, die ihr das magische
+Sklavenhalsband angelegt hat: Die Hexe besitzt den Schlüssel, spürt jede
+Manipulation am Halsband, kann Morgaines ungefähre Entfernung wahrnehmen und
+ihr aus der Ferne Schmerzen zufügen. Morgaine bietet ihre Unterstützung als
+Zauberkundige an, sobald sie das Halsband los ist. Während des Gesprächs landet
+ihr schwarzer Rabe **Morrigan** auf ihrer Schulter; Morgaine dankt ihm, ehe der
+Vogel kurz auf Fox' Schulter hüpft und ihr blutig in den Finger pickt, bis Fox
+ihn verscheucht. Als Kupfer befiehlt, die Kisten wegzubringen, weil der
+Anführer die Oger sehen wolle, ziehen sich die Gefährten in den Gang Richtung
+Schmiede zurück. Kyras lässt Morgaine im Weggehen etwas Essbares zurück, und
+sie sorgt dafür, dass ein untoter Oger die Holzkiste mit Jakardros und Thal in
+die Schmiede trägt.
+
+## Barl Bruchbeins Rede und die Gefangenen aus Bitterbroich
+
+In der stark verrauchten Schmiede entdecken die Gefährten einen dicken, aber
+angekohlten und morschen Stützpfeiler, der nach Ginas fachkundiger
+Einschätzung die Decke nur noch knapp hält. Kurz darauf ruft der dortige
+Aufseher alle Schmiedeoger zur Versammlung in die große Halle. Die Gefährten
+verstecken sich in engen natürlichen Seitennischen des Ganges, während der noch
+unsichtbare Kyras am Eingang stehen bleibt, bis die lebenden Oger vorüber sind.
+In der bis auf willenlose untote Oger leeren Schmiede steigen Jakardros und
+Thal aus ihrer Kiste und schließen sich der Gruppe an. Statt die Schmiede
+sofort zum Einsturz zu bringen, folgen die Gefährten den Ogern bis in Hörweite
+der großen Halle, in der sich nun 50 bis 60 Oger aus Minen und Schmiede
+drängen; Morgaine steht mittendrin und beschreibt das Geschehen über *Botschaft*.
+
+Über die westliche Treppe führen die beiden elfischen Söldnerinnen sieben bis
+acht verängstigte, zerschundene Bewohner aus Bitterbroich in die Halle. Kurz
+darauf tritt unter erzwungenem Jubel ein fünf bis sechs Meter großer,
+dunkelhäutiger Steinriese mit goldenen Ohrringen und einem gewaltigen
+Erdspalter auf dem Rücken hervor – **Barl Bruchbein**. In seiner Rede schwört
+er die Oger darauf ein, an der Seite der Riesen wie zu den Hochzeiten des
+Thassilonischen Reichs wieder die führende Macht zu werden, und wirft den
+ausgehungerten Ogern den leblosen Körper eines Halblings zum Fraß vor, der
+sofort zerrissen wird. Die übrigen Gefangenen aus Bitterbroich wolle er
+zunächst mit seiner Rune versehen, damit sie in den Minen und Schmieden
+arbeiten. Barl packt den sich wehrenden Elfen **Baldur** mit einer Hand und
+nimmt ihn direkt mit die Treppe hinauf; auch die beiden elfischen
+Söldnerinnen ziehen sich zurück. Die Aufseher führen die restlichen Gefangenen
+in den rechten Minengang und treiben die Oger zurück in die Minen und die
+Schmiede, während die Gefährten erneut in den Seitennischen Deckung suchen.
+
+## Das falsche Alarmhorn, der Einsturz der Schmiede und Morgaines Befreiung
+
+Inzwischen ist die *Unsichtbarkeit* der Gefährten abgelaufen. Da die große
+Halle wieder besetzt ist, der Lärm aus Schmiede und Minen aber die Gänge
+weitgehend abschirmt, beschließt die Gruppe, die Oger wegzulocken und die
+Schmiede zum Einsturz zu bringen. In der Halle bemerkt Kupfer den Verlust
+seines Horns, peitscht einen schlafenden Oger aus und richtet seinen Verdacht
+auf Morgaine. Bevor er zuschlagen kann, ziehen sich die Gefährten in die
+Seitengänge zurück, und Brocc erzeugt magisch das tiefe Dröhnen eines
+Alarmhorns aus Richtung der Schmiede. Kupfer treibt sofort alle lebenden Oger
+aus der großen Halle bewaffnet in die Schmiede und folgt ihnen selbst, sodass
+nur die reglosen untoten Wachoger und Morgaine in der Halle verbleiben.
+
+Fox, Kyras, Cal, Tobin, Jakardros, Shalelu und Thal schleichen in die große
+Halle hinüber und beziehen nahe der westlichen Treppe Stellung. Unterdessen
+wirkt Brocc *Unsichtbarkeit* auf sich, verwandelt sich in ein kleines
+Erdelementar und gleitet unter den angekokelten Stützpfeiler in der Schmiede,
+um das Erdreich darunter zu lockern, während Gina mit schussbereiter Waffe im
+Gang wartet. Als die Oger in der Schmiede verwirrt feststellen, dass niemand
+Alarm geschlagen hat, dreht sich Kupfer um und entdeckt Gina. Sofort feuert
+Gina zwei gezielte Schüsse auf den bereits gelockerten Pfeiler ab: Die Kugeln
+durchschlagen das morsche Holz, der Pfeiler bricht zusammen und die gesamte
+Decke der Schmiede stürzt ein. Rund 20 bis 25 Oger – darunter der Aufseher –
+werden unter den Gesteinsmassen begraben, während Brocc sich unverletzt durch
+den Boden zurückzieht.
+
+Zurück in der großen Halle will die Gruppe Morgaine nicht dem sicheren Verdacht
+der Minenoger aussetzen und unternimmt den Versuch, ihr Sklavenhalsband zu
+lösen. Während Cal und Gina an den Mineneingängen und Kyras am Haupteingang
+Wache stehen, versucht Fox – unterstützt durch Tobins Lied des Erfolgs und Cals
+*Göttliche Führung* – das Schloss zu knacken, doch ihr Dietrich bricht ab.
+Sofort zieht sich das Halsband schmerzhaft um Morgaines Hals zusammen, und die
+Stimme der Hexe meldet sich in ihrem Kopf. Brocc reagiert umgehend mit einer
+Schriftrolle *Magie aufheben* und bannt die Verzauberung erfolgreich. Fox
+schneidet das nun entzauberte Halsband ab, und Morgaine hüllt sich in magischen
+Schutz. Da die Vettel nun gewarnt ist, zieht Gina vor dem Aufbruch noch den
+Wandhebel über dem linken Minengang, in den keine Gefangenen geführt wurden.
+Die Feuersteinzündung bringt das Sprengfass zur Explosion und verschüttet den
+linken Minenzugang.
+
+## Aufstieg über die Treppe, Gretaldas Angebot und Aufteilung der Gruppe
+
+Die Gefährten sowie Morgaine, Shalelu, Jakardros und Thal schleichen gemeinsam
+die schmale, ansteigende Treppe im Westen hinauf. Unterwegs nimmt die
+blauhäutige Vettel **Gretalda** erneut telepathisch Kontakt zu Morgaine auf:
+Sie erklärt, noch keinen Alarm ausgelöst zu haben, und stellt ein Ultimatum –
+Morgaine solle mit genau einer Vertrauensperson zu ihr hinaufkommen, um eine
+Vereinbarung zu treffen, andernfalls werde sie die gesamte Festung alarmieren.
+Morgaine sagt zum Schein zu, woraufhin die Verbindung abbricht.
+
+Noch während die Gruppe über ihr Vorgehen berät, stapfen zwei stämmige,
+gerüstete Aufseher-Oger von oben herab, die sich darauf freuen, Gefangene zu
+essen. Alle drücken sich in kleine Seitennischen, doch Morgaine reagiert zu
+spät und wird entdeckt. Sie behauptet, Gretalda erwarte sie, und redet den
+hungrigen Ogern aus, ihr einen Arm abzureißen. Als Cal aus der Deckung mit
+*Überzeugendes Wort* nachhilft, widersteht der Oger dem Zauber, bemerkt die
+fremde Stimme in seinem Kopf und fragt misstrauisch, ob Morgaine allein sei.
+Geistesgegenwärtig tritt Brocc aus seinem Versteck und gibt sich als neuer
+Gefangener aus, der ebenfalls zur Vettel müsse. Da Gefangene ohne Rune
+unangetastet bleiben müssen, lässt der Oger die beiden passieren, durchsucht
+Brocc jedoch zuvor, wirft dessen Sichel achtlos weg und nimmt ihm seinen
+Kräuterbeutel ab, ehe die beiden Oger die Treppe hinunter in Richtung Minen und
+Schmiede weitergehen.
+
+Um zu verhindern, dass die beiden Aufseher-Oger die eingestürzten Gänge
+entdecken und Verstärkung holen, teilt sich die Gruppe in der Dunkelheit auf:
+**Morgaine** und **Brocc** – der im Notfall mit *Dimensionstür* fliehen kann –
+biegen links in eine enge, nach Verwesung und scharfen Kräutern riechende Höhle
+ab, um Gretalda im Gespräch hinzuhalten. **Fox**, **Kyras**, **Gina**, **Cal**,
+**Tobin** sowie **Jakardros**, **Shalelu** und **Thal** folgen den beiden Ogern
+die Treppe hinab, um sie auszuschalten und Broccs Kräuterbeutel zurückzuholen.
+An diesem Punkt endet die Sitzung.
+
 # Sitzung vom 09. Dezember 2026: Der Kampf im Eis und der Aufstieg zum Großen Haken
 
 ## Erinnerung und Kampf gegen das Eisskelett

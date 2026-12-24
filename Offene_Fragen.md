@@ -1,8 +1,16 @@
 
 # Offene Fragen
 
+* Was will die blauhäutige Vettel Gretalda mit Morgaine vereinbaren, und welche Rolle spielt sie am Großen Haken? Nachdem Brocc Morgaines magisches Sklavenhalsband entzaubert hatte, löste Gretalda noch keinen Alarm aus, sondern verlangte telepathisch, dass Morgaine mit genau einer Vertrauensperson zu ihr hinaufkommt; Morgaine und Brocc sind auf dem Weg in ihre Höhle. - 261216
+* Was bewirkt die Rune, mit der Barl Bruchbein die Gefangenen aus Bitterbroich versehen will, und was geschieht mit Baldur? Barl nahm den Elfen nach seiner Rede persönlich die westliche Treppe hinauf mit, um ihn als Ersten mit seiner Rune zu versehen. - 261216
 * Warum wurden Bewohner aus Bitterbroich – darunter die Wirtin Helga und der Elf Baldur – entführt und zum Großen Haken gebracht, und wie viele Dorfbewohner sind betroffen? Laut dem belauschten Gespräch der elfischen Söldnerinnen waren sie an der Entführung eines Dorfes beteiligt, wobei eine von ihnen einen Halbling mit Kyras' schwarzem Schwert gefällt habe; im Schnee waren sieben bis acht kleinere Spuren zu sehen. - 261209
+
+  261216: In der großen Halle des Großen Hakens wurden sieben bis acht gefangene Bewohner aus Bitterbroich vorgeführt. Barl Bruchbein warf den ausgehungerten Ogern den leblosen Körper eines Halblings zum Fraß vor und erklärte, die übrigen Gefangenen sollten mit seiner Rune versehen werden und anschließend in den Minen und Schmieden arbeiten. Baldur nahm er direkt die westliche Treppe hinauf mit, während die übrigen Gefangenen in den rechten Minengang geführt wurden. Wie viele Dorfbewohner insgesamt betroffen sind und was genau mit ihnen geschieht, bleibt offen.
+
 * Für wen werden in der Lagerhöhle am Großen Haken Waffen und Rüstungen in Riesengröße gelagert, und was genau produzieren die Oger in den Minen und Schmieden des Berges? Brocc erkannte die Ausrüstung als zu groß für Oger und passend für Riesen; Jakardros vermutete die Bewaffnung einer Armee. Die Gruppe ließ die Kisten vorerst unberührt, um die Besatzer nicht zu alarmieren. - 261209
+
+  261216: Barl Bruchbein erwies sich als Steinriese und versprach den Ogern in seiner Rede, an der Seite der Riesen wie zu den Hochzeiten des Thassilonischen Reichs wieder die führende Macht zu werden. Die Gruppe brachte die Schmiede zum Einsturz und sprengte den linken Minenzugang. Für welche Riesen die Ausrüstung bestimmt ist und was genau abgebaut und gefertigt wird, bleibt offen.
+
 * Wer oder was ist das von Eis umhüllte, schwarze Skelett in der Lagerhöhle am Großen Haken, und von wem stammt die große Blutspur unter dem Eis? Das Skelett durchschaute "Vor Untoten verstecken", bewegt sich durch festes Eis und zieht am Sitzungsende Cal hinab. - 261202
 
   261209: Fox erlebte die Erinnerung des Wesens mit: Ein Mann beim Eisfischen auf dem See vor dem noch rauchlosen Großen Haken wurde von einem rotäugigen Skelett ins Eis gezogen und erstickte dort. Im Kampf zerstörte Kyras das Eisskelett, und die Gefährten verbrannten seine Knochen. Was genau das Wesen war und von wem die Blutspur unter dem Eis stammt, blieb ungeklärt.
@@ -31,6 +39,8 @@
 
   261209: Am Fuß des Großen Hakens erkannte Gina die elfischen Stimmen der beiden Frauen, als Gefangene aus Bitterbroich per Kranplattform hinaufgebracht wurden. Cal belauschte ihr Gespräch mit "Sprachen verstehen": Sie arbeiten offenbar als Söldnerinnen, waren an der Entführung von Dorfbewohnern beteiligt, wollen aber vor einer möglichen Wiederbelebung als Untote unangekündigt abziehen. Eine der beiden prahlte mit einem neuen schwarzen Schwert, das Kyras als sein gestohlenes Schwert erkannte. Ihre wahre Identität und ihr weiterer Verbleib bleiben offen.
 
+  261216: Die beiden elfischen Söldnerinnen führten sieben bis acht Gefangene aus Bitterbroich in die große Halle des Großen Hakens und zogen sich nach Barl Bruchbeins Rede wieder die westliche Treppe hinauf zurück. Ihre wahre Identität und der genaue Verbleib des Schwerts bleiben offen.
+
 * Warum trägt ungefähr die Hälfte der Festgäste in Schildkrötenfähre Sihedron-Tätowierungen? Gina erkannte die Zeichen im offenbar einheimischen Publikum; eine nähere Untersuchung steht aus. - 261104
 * Wer ist die Cal vertraute magische Erscheinung an der Bar, und was bewirkt ihr Geschenk aus Numeria? Der Mann übergab ihm einen Schwertgriff ohne Klinge und Handschutz, aber mit einem Knopf. Seine Identität und die Funktion des Gegenstands wurden nicht ausdrücklich geklärt. - 261104
 
@@ -42,7 +52,6 @@
 
   261118: Ein rund neun Meter langer Knochenhecht rammte eine der Fähren und wurde von der Gruppe getötet. Brocc entdeckte im Nebel fluoreszierende magische Fäden und vermutete einen Fluch. Ob die Fäden mit den abendlichen Lichtern oder dem Knochenhecht zusammenhängen und was aus dem anderen Boot wurde, bleibt offen.
 
-* Wie groß sind die Überschwemmungsschäden in Schildkrötenfähre nach dem Ablassen des Wassers aus dem Schädeldamm? Die Gruppe hat die Schleusen selbst geöffnet und Wasser abgelassen. Bei der Rückkehr erkennt sie Wasserschäden, feuchte Stellen und leichte Verwüstungen an einigen Häusern. Thal berichtet von Evakuierungen durch die Schwarzpfeile; das Wasser ist inzwischen zurückgegangen, und das Dorf arbeitet gemeinsam an den Reparaturen. Offen bleibt das genaue Ausmaß der Schäden. - 261028; ergänzt 261104
 * Worauf beziehen sich Morgaines Talent, der besprochene Fluch und das Dreieck in Boudiccas Briefen? Boudicca fand keine geschichtlichen Parallelen zu dem Talent, warnte vor unbekannten negativen Nebenwirkungen von Flüchen und konnte zum Dreieck nichts herausfinden. Eine Verbindung zu Fox oder zum Symbol des zerbrochenen Dreiecks ist nicht bestätigt. - 261028
 * Wer oder was sind die drei unheimlichen Verfolger der Gruppe, und warum folgten sie ihr? Zwei der Kreaturen wurden als Fleischgolems erkannt, die dritte ist ein Skelett mit herausquellenden Eingeweiden und einer langen Zunge. Sie folgten der Gruppe seit dem Gewaltmarsch durch den Kriegwald und griffen am 14.10. gemeinsam mit den Ogern an. Das Skelett und mindestens ein Fleischgolem wurden zerstört; am Ende der Sitzung vom 14.10. kämpfte noch mindestens ein Fleischgolem. Am 21.10. tötete der letzte Fleischgolem Fafnir und wurde anschließend von Kyras zerstört. Herkunft und Beweggründe der Kreaturen sind weiterhin unbekannt. Besonders auffällig war zuvor ihre Reaktion auf Gina, die die Nachhut bildete. - 261007; ergänzt 261014, 261021
 * Was hat es mit den abyssischen Geysiren im Bach im Kriegwald auf sich? Mehrere gleichartige Öffnungen unter der Wasseroberfläche setzen bei Berührung oder Annäherung gewaltige Schallwellen frei. Tobin identifizierte sie anhand der Schriften von Dr. Dranzel als Auslässe dämonischer Energie aus dem Abyss. Warum sie sich gerade dort befinden, ist unbekannt. - 261007
@@ -59,6 +68,8 @@
 
 * Warum nimmt Fox neben ihrem eigenen Herzschlag einen zweiten, teilweise synchronen Rhythmus wahr, und hängt dies mit ihrer Wiederbelebung oder der Klauenhand zusammen? - 260909
 * Was geschah mit der echten Bewohnerin der Hütte im Splitterbaumtal? Nach dem Tod der Blutvettel brach die magisch veränderte Erscheinung des Hauses zusammen. Zurück blieb eine verwüstete kleine Steinhütte mit Kräutergarten, alchemistischen Resten, Zauberstabrohlingen und Briefen, die auf eine frühere Bewohnerin hindeuten. - 260909
+
+  261216: In der Nachbesprechung wurde bestätigt, dass die Elfe Morgaine die ursprüngliche Bewohnerin der Hütte im Splitterbaumtal ist. Die Gefährten trafen sie am Großen Haken als Gefangene der Vettel Gretalda und befreiten sie von ihrem Sklavenhalsband. Wie die Blutvettel ihre Hütte übernahm und wie Morgaine in Gretaldas Gewalt geriet, ist weiterhin ungeklärt.
 * Warum befand sich auch auf dem magischen Lichtgürtel aus der verwüsteten Hütte das Symbol des zerbrochenen Dreiecks? - 260909
 * Warum steigen aus Richtung der Ranickfeste große dunkle Rauchwolken auf, und was ist dort seit dem Tod Jakrats geschehen? - 260909
 
@@ -71,23 +82,24 @@
 * Wer oder was hat das zweite Katapult zerbissen und die Oger angegriffen? Die Spuren deuten auf eine große, primitive, ogerähnliche Kreatur; Trolle sind naheliegend. Shalelu berichtete zudem, dass der Damm laut Aussagen aus dem Dorf offenbar von einem Trollstamm besetzt wurde. An älteren Ogerleichen fanden sich teils ähnliche Biss- und Kratzspuren, teils aber auch Verletzungen durch Ogerhaken und Knüppel. Am 19.08. wurden tatsächlich mehrere Trolle im Kontrollhaus des Schädeldamms angetroffen. Ob sie auch für die Bissspuren am Katapult verantwortlich waren, bleibt ungeklärt. - 260812
 * Was bewirkt der Ring des Magiers vom Schädeldamm genau? Der Ring trägt einen großen blutroten Stein und weist eine ungewöhnliche Mischung aus Erkenntnis- und Verzauberungsmagie auf. Besonders auffällig ist, dass seine Magie derjenigen auf dem bei der Lamiamatriarchin gefundenen Ring ähnelt. Welche Funktion diese Ringe haben und wie der Magier mit der Lamiamatriarchin beziehungsweise Lucrezia verbunden war, ist ungeklärt. - 260812
 * Wird Kaven vor Gericht gestellt, und was kann er noch über Lucrezia, den Siebenstern und den Verrat an der Ranickfeste berichten? - 260722
-* Warum verschwand Lamatar bei jedem Vollmond für zwei Nächte, und wohin ging er? Zur Zeit des Ogerangriffs hielt er sich offenbar im Schimmersumpf auf und gilt weiterhin als vermisst. Laut Jakardros begründete er seine Rückzüge mit Einkehr und Zeit für sich selbst. Die Schwarzpfeile haben jemanden für eine magische Suche angeschrieben, bislang jedoch keine Antwort erhalten. - 260722; ergänzt 261104
-
-  261118: Laut Yap traf sich Lamatar regelmäßig mit Myriana im Schimmersumpf. Yap sah ihn vor etwa einem Monat beim Eintreffen zu ihrem letzten bekannten Treffen. Als Yap zurückkam, war Lamatar nicht mehr da. Ob alle Vollmondabwesenheiten diesen Treffen galten und was aus Lamatar wurde, bleibt offen.
-
-  261125: Myriana bestätigte die regelmäßigen Treffen mit ihrem Geliebten und berichtete, dass er ihr beim letzten Treffen von Angreifern genommen wurde. Sie hörte sie vom Großen Haken sprechen; ihr Versuch, Lamatar wiederzuerwecken, wurde durch etwas blockiert. Sein genaues Schicksal und Barls mögliche Beteiligung sind ungeklärt.
-
 * Was beabsichtigten die Oger und der Sichedronkult mit dem Beschuss des Damms: seine Zerstörung, die Befreiung von etwas oder ein anderes Ziel? - 260722
 * Was für einen Ring hatte die Lamiamatriarchin? Der Ring ist grün und mit dem Symbol eines Salamanders verziert. Seine mögliche Verbindung zu den Lysanders wird in [Fox' persönlicher Quest](Quests.md#fox-persönliche-quest-findet-das-schicksal-ihrer-eltern-heraus) verfolgt; sie ist nicht bestätigt. - 260715
 * Was bedeuten die zerbrochenen Dreiecke auf dem Ogerhaken von Jakrat, den Dolchen der Lamiamatriarchin und dem magischen Lichtgürtel aus der Hütte im Splitterbaumtal? - 260715
 
   261202: Tobin erkannte dasselbe Zeichen des zerbrochenen Dreiecks auch auf den geschmiedeten Schwertern einer schwer gerüsteten Oger-Patrouille am Großen Haken.
 * Welche Namen stehen noch auf der Schriftrolle der Lamiamatriarchin außer Kaven und Ralf? - 260715
-* Was wird aus den Ogern in der Ranickfeste? Gewinnt der kleine Oger mit den drei Haaren auf der Beule, den Tobin zum Anführer der Oger ernannt hat, den Kampf um die Nachfolge von Jakrat? - 260715
-
-  261125: Der Oger mit den drei Haaren lag tot am Ort des Hinterhalts auf Shalelu. Bei der kurzen Erkundung der Feste fanden Fox und Cal weitere tote Oger, aber keine Anzeichen einer neuen Besetzung. Was aus den übrigen Ogern wurde und wie der Nachfolgekampf ausging, bleibt offen.
 
 # Beantwortet
+
+* Warum verschwand Lamatar bei jedem Vollmond für zwei Nächte, und wohin ging er? Zur Zeit des Ogerangriffs hielt er sich offenbar im Schimmersumpf auf und gilt weiterhin als vermisst. Laut Jakardros begründete er seine Rückzüge mit Einkehr und Zeit für sich selbst. Die Schwarzpfeile haben jemanden für eine magische Suche angeschrieben, bislang jedoch keine Antwort erhalten. - 260722; ergänzt 261104
+
+  261118: Laut Yap traf sich Lamatar regelmäßig mit der Nymphe Myriana im Schimmersumpf. Yap sah ihn vor etwa einem Monat beim Eintreffen zu ihrem letzten bekannten Treffen; als Yap zurückkam, war Lamatar nicht mehr da.
+
+  261125: Myriana bestätigte die regelmäßigen Treffen mit ihrem Geliebten im Schimmersumpf und berichtete, dass er ihr beim letzten Treffen von Angreifern genommen wurde, die vom Großen Haken sprachen. Ihr Versuch, Lamatar wiederzuerwecken, wurde durch etwas blockiert. Sein weiteres Schicksal am Großen Haken und Barls mögliche Beteiligung bleiben offen (siehe Quest "Findet Lamatar Bayden").
+
+* Was wird aus den Ogern in der Ranickfeste? Gewinnt der kleine Oger mit den drei Haaren auf der Beule, den Tobin zum Anführer der Oger ernannt hat, den Kampf um die Nachfolge von Jakrat? - 260715
+
+  261125: Nein – der Oger mit den drei Haaren lag tot am Ort des Hinterhalts auf Shalelu. Bei der Rückkehr zur ausgebrannten Ranickfeste fanden Fox und Cal weitere tote Oger, aber keine lebenden Besatzer oder Anzeichen einer neuen Besetzung mehr; die Festung ist verlassen.
 
 * Was ist aus Schwinge, Feder und Rute nach dem Ogerhinterhalt auf Shalelu geworden? Schwinge wurde von einem Speer getroffen, die Wölfe gerieten in ein Netz. Shalelu kennt ihr weiteres Schicksal nicht. Die Wölfe sind auch nicht in Schildkrötenfähre angekommen. - 261028; ergänzt 261104
 
@@ -96,6 +108,10 @@
 * Wer ist der dürre, feenhafte Gast mit kleinen Flügeln, den Jakardros ins Gasthaus bringt, und welches Anliegen hat er? Die Sitzung endet bei seiner freundlichen Begrüßung. - 261111
 
   261118: Der Besucher heißt Yap und bittet die Gruppe um Hilfe für seine Herrin Myriana, eine Nymphe im Schimmersumpf.
+
+* Wie groß sind die Überschwemmungsschäden in Schildkrötenfähre nach dem Ablassen des Wassers aus dem Schädeldamm? Die Gruppe hat die Schleusen selbst geöffnet und Wasser abgelassen. - 261028
+
+  261104: Bei der Rückkehr erkannte die Gruppe Wasserschäden, feuchte Stellen und leichte Verwüstungen an einigen Häusern. Laut Thal war der Schädelfluss plötzlich angestiegen, die Schwarzpfeile evakuierten Bewohner rechtzeitig aus ihren Häusern, und das Wasser ging bald wieder zurück. Die Dorfbewohner reparierten die Schäden gemeinsam und feierten am Abend bereits ein Dorffest.
 
 * Erreichen Jakardros und Thal Schildkrötenfähre mit Kaven lebend, oder setzen sie Tobins unausgesprochene Billigung einer Hinrichtung um? - 260722
 
